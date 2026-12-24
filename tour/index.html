@@ -757,6 +757,11 @@ window.tour={
      7,
      -93.7,
      -18
+    ],
+    [
+     18,
+     88.4,
+     -15
     ]
    ]
   },
@@ -3009,11 +3014,11 @@ function positionRoutes(){
   }else if(!a.inside){
     // Shortcuts for doors just beyond a narrow screen, and the duo behind the viewer.
     const facing=Math.abs(angle(view[0]-scene.view[0]))<27&&Math.abs(view[1]-scene.view[1])<24;
-    if(!facing||!({2:[5,18],3:[5],7:[9,14],82:[85],77:[18,81,91],91:[93],96:[92,93],100:[102,103],111:[112,113,114,116]}[scene.id]||[]).includes(a.id))continue;
-    // Both destinations behind the viewer share a corridor. Keep their arrows together.
-    a.arrow=scene.id===91||scene.id===96?'right':a.rel<0?'left':'right';
+    if(!facing||!({2:[5,18],3:[5],5:[18],7:[9,14],82:[85],77:[18,81,91],91:[93],96:[92,93],100:[102,103],111:[112,113,114,116]}[scene.id]||[]).includes(a.id))continue;
+    // Keep shortcuts to the opposite corridor on one side as the view crosses 180°.
+    a.arrow=scene.id===5||scene.id===91||scene.id===96?'right':a.rel<0?'left':'right';
     a.x=a.arrow==='left'?0:maxX;
-    a.y=scene.id===91?h*.43:h*.5-(a.pitch-view[1])*Math.PI/180*cam.focal;
+    a.y=scene.id===91?h*.43:scene.id===5?h*.64:h*.5-(a.pitch-view[1])*Math.PI/180*cam.focal;
   }
   candidates.push(a)
  }
@@ -3046,6 +3051,24 @@ function positionRoutes(){
   if(!best)continue;
   occupied.push(best);a.visible=true;a.x=best.l+bw/2;a.y=best.t+bh/2;
   a.b.style.transform='translate3d('+best.l+'px,'+best.t+'px,0)'
+ }
+ // On compact phones a fifth hall route may not fit around the projected doors.
+ // Use the free rows between the header and footer, retaining horizontal alignment.
+ if(scene.id===5&&small&&!short&&occupied.length<candidates.length&&candidates.length>1){
+   const start=Math.max($('floors').getBoundingClientRect().bottom,$('return').getBoundingClientRect().bottom)+8;
+   const heights=candidates.reduce((n,a)=>n+a.b.offsetHeight,0);
+   const gap=Math.min(8,(bottom-start-heights)/(candidates.length-1));
+   if(gap>=2){
+     const total=heights+gap*(candidates.length-1);
+     let y=clamp((h-total)/2,start,bottom-total);
+     for(const a of candidates){
+       const bw=a.b.offsetWidth,bh=a.b.offsetHeight;
+       const x=clamp(a.x-bw/2,minX,maxX-bw);
+       a.visible=true;a.x=x+bw/2;a.y=y+bh/2;
+       a.b.style.transform='translate3d('+x+'px,'+y+'px,0)';
+       y+=bh+gap
+     }
+   }
  }
  for(const a of targets)a.b.hidden=!a.visible;
 }
