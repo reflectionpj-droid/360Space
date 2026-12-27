@@ -73,7 +73,7 @@ function setZoom(v){
 }
 function pick(i){
  const [id,title,y,p,f,a,b]=pairs[i];$('#name').textContent=title;$('#older').src=a;$('#now').src=b;
- $('#open').href='tour/index.html'+'#node'+[id,y,p,f].join(',');
+ $('#open').href='tour/index.html'+'#node'+[id,y,p,115].join(',');
  $('#count').textContent=String(i+1).padStart(2,'0')+' / '+pairs.length;
  Array.from(nav.children).forEach((el,k)=>el.setAttribute('aria-pressed',i===k?'true':'false'));
  const item=nav.children[i];nav.scrollLeft=Math.max(0,item.offsetLeft-nav.offsetLeft-(nav.clientWidth-item.clientWidth)/2);
