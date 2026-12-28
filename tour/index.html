@@ -265,10 +265,10 @@ header,footer,#return,#tools,#pins,#wake{transition:opacity .32s ease}
 #catalogPick{margin-left:auto;margin-right:15px;background:#ffecc915;color:var(--accent);height:40px;padding:0 17px}
 #catalogPick:hover{background:#ffecc926}
 #catalogPick svg{width:18px}
-#finder,#equipment,#booking{background:#1c1b18;color:#fffdf8;border:1px solid #fff2}
+#finder,#booking{background:#1c1b18;color:#fffdf8;border:1px solid #fff2}
 #finder .dialogHead,.eqActions,.peopleRow,.choices,.matchHead{flex-shrink:0}
 #finder{width:min(616px,94vw);padding:25px 27px 22px;gap:18px}
-#finder h2,#equipment h2,#booking h2{font-size:clamp(1.43rem,2.4vw,1.8rem);line-height:1.2}
+#finder h2,#booking h2{font-size:clamp(1.43rem,2.4vw,1.8rem);line-height:1.2}
 #finder h3{font-size:.96rem;font-weight:bold}
 .peopleRow,.matchHead,.stepper,.switches,.match,.eqNumbers,.eqActions,#eqList div{display:flex;align-items:center}
 .peopleRow,.matchHead,.eqNumbers,#eqList div{justify-content:space-between}
@@ -301,36 +301,6 @@ header,footer,#return,#tools,#pins,#wake{transition:opacity .32s ease}
 .match:hover .matchAction,.match:focus-visible .matchAction{background:var(--accent);color:var(--ink)}
 #noMatch p{font-size:.94rem;line-height:1.5;color:#e0dcd2}
 #noMatch button{margin-top:15px}
-#equipment{width:min(512px,94vw);padding:0;gap:0;max-height:min(92dvh,885px);scrollbar-width:thin}
-#equipment[open]{display:block}
-.hero{isolation:isolate;position:relative;height:clamp(143px,23dvh,205px);display:flex;align-items:flex-end}
-.hero img,.hero:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.hero:after{content:'';background:linear-gradient(180deg,#100f0c05 10%,#100f0c26 30%,#100f0cab 66%,#1c1b18 100%);z-index:-1}
-.hero .close{position:absolute;right:15px;top:15px;background:#1b1915c7;backdrop-filter:blur(15px)}
-.eqHead{padding:0 25px 12px;text-shadow:0 1px 3px #0006}
-.eqHead p{color:var(--accent);font-weight:bold;font-size:.92rem;margin-bottom:5px}
-.inside{padding:5px 25px 0}
-.eqNumbers{border-bottom:1px solid #ffffff23;padding:0 0 15px;gap:15px}
-.eqNumbers>div{display:grid;gap:3px}
-.eqNumbers>div:last-child{text-align:right}
-.eqNumbers small,#eqList dt{color:#c7c0b3;font-size:.88rem}
-.eqNumbers strong{color:var(--accent);font-size:1.19rem;letter-spacing:-.016em}
-#layouts{margin:15px 0 0}
-#eqList{display:grid;gap:9px;margin:17px 0 15px}
-#eqList div{gap:18px;align-items:baseline}
-#eqList dd{margin:0;text-align:right;font-size:.91rem;white-space:pre-line;font-weight:700}
-#rates{display:inline-block;padding:6px 0}
-.eqActions{padding:16px 25px 21px;gap:10px;position:sticky;bottom:0;background:#1c1b18f7;backdrop-filter:blur(10px)}
-.eqActions button{flex:1;padding:0 12px}
-#booking{width:min(446px,94vw);gap:14px}
-#booking h3{font-size:1.14rem}
-#booking p{font-size:.94rem;line-height:1.55}
-#booking .address{font-size:.85rem}
-#reservation{background:#fff1;border-radius:14px;padding:14px 16px}
-#booking #reserveDesc{font-size:.9rem;margin-top:3px}
-#bookDetails{margin-top:10px}
-.draftCopy{gap:9px;align-self:center;padding:2px 6px}
-.draftCopy svg{width:17px;height:17px}
 .fallbackCopy{display:block;color:white;background:#1c1b18;padding:8px;font:inherit;width:100%;min-height:6rem;resize:none;border-radius:6px}
 @media(min-width:831px) and (max-width:1150px){
  .extras{--round:40px;gap:7px}
@@ -368,13 +338,6 @@ header,footer,#return,#tools,#pins,#wake{transition:opacity .32s ease}
  #catalogPick{margin-right:5px;height:36px;font-size:.79rem;gap:6px;padding:0 10px}
  #catalogPick svg{display:none}
  #catalog .dialogHead h2{font-size:1.24rem}
- .inside,.eqHead{padding-left:17px;padding-right:17px}
- #eqList div{gap:7px}
- #eqList dd,#eqList dt{font-size:.81rem}
- .eqActions{padding:11px 15px 16px;gap:7px}
- .eqActions .action{font-size:.83rem;padding:0 8px;gap:6px}
- .eqActions svg{width:17px;height:17px}
- .eqNumbers strong{font-size:1.05rem}
 }
 @media(max-height:700px){
  #tools button{height:31px;width:34px}
@@ -384,17 +347,14 @@ header,footer,#return,#tools,#pins,#wake{transition:opacity .32s ease}
  #finder>*+*{margin-top:11px}
  #matches{margin-top:5px}
  #finder{padding-top:16px;padding-bottom:15px}
- #equipment .eqActions{margin:0!important}
 }
 @media(max-height:540px){
  #tools #center,#tools span{display:none}
  #tools{top:42%;padding:3px}
  #tools button{width:32px;height:31px}
  .extras #menu{font-size:0;gap:0;width:var(--round);padding:0}
- #equipment[open]{padding:0}
  #finder .choices{grid-template-columns:1fr;gap:9px}
  #finder .choices>div{grid-template-columns:28% 1fr}
- .hero{height:125px}
  #matches{max-height:none;overflow:visible}
 }
 @media(max-width:430px){
@@ -409,7 +369,6 @@ header,footer,#return,#tools,#pins,#wake{transition:opacity .32s ease}
 @media(max-width:360px){
  .extras{--round:34px}#catalogPick{padding:0 6px;font-size:.72rem}
  #finder .dialogHead h2{font-size:1.15rem}
- .eqActions svg{display:none}
 }
 
 /* Project the instructions onto the front of the reception counter. */
@@ -494,6 +453,335 @@ header,footer,#return,#tools,#pins,#wake{transition:opacity .32s ease}
 .focusTiles .resolved{animation:none}
 .focusTiles.medium .zoomFace{width:4096px;height:4096px;margin:-2048px}
 
+/* Booking and catalogue share the photographic tour's type, palette and controls. */
+#finder{width:min(676px,95vw);gap:14px}
+#finder .peopleRow{display:flex;padding-top:10px}
+#finder .choices{gap:9px}
+#finder .stepper output{width:98px;font-size:1rem}
+#finder .matchHead{padding-top:10px}
+#matches{grid-auto-rows:max-content;max-height:min(44dvh,445px)}
+.findFoot{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #fff2;padding-top:12px}
+.findFoot button,#bookPick,#foodInfo,.draftCopy{color:var(--accent);font-weight:600;font-size:.9rem;gap:9px}
+.findFoot button:hover,#bookPick:hover,#foodInfo:hover,.draftCopy:hover{text-decoration:underline;text-underline-offset:4px}
+#finder .match{gap:14px}
+.match img{flex:none}
+.matchData small{line-height:1.35}
+#booking[open]{display:block;padding:0;width:min(952px,95vw);max-height:93dvh;scrollbar-width:thin;line-height:1.4;--g:25px;scroll-padding-top:72px}
+.bookTop{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;position:sticky;z-index:3;top:0;padding:13px var(--g);background:#1c1b18f5;backdrop-filter:blur(16px);border-bottom:1px solid #fff2}
+.bookTop>span{font-size:1rem;font-weight:bold}
+.bookTop .close{justify-self:end;--round:36px}
+#bookPick{justify-self:start}
+#bookPick svg{width:18px}
+.bookGrid{display:grid;grid-template-columns:minmax(0, .91fr) minmax(0,1.09fr);gap:calc(var(--g)*1.3);padding:var(--g);margin:0!important}
+.bookStory,.bookForm{min-width:0}
+.bookImage{position:relative;overflow:hidden;border-radius:16px;isolation:isolate;aspect-ratio:1.86;background:#13120f}
+.bookImage img{width:100%;height:100%;object-fit:cover}
+.bookImage .action,#justPhoto{position:absolute;bottom:12px;left:12px;border-radius:30px;font-weight:650;font-size:.875rem;--round:38px;padding:0 15px}
+#justPhoto{padding:9px 14px;background:#1a1615da;border:1px solid #fff3}
+.bookHead{padding:17px 0}
+#eqMeta{color:var(--accent);font-size:.89rem;font-weight:bold}
+#reserveTitle{margin:5px 0 7px;text-wrap:balance}
+#reserveDesc{font-size:1rem;color:#fff}
+#sampleText,#priceNote,#eqExtra,#timingHint,#bookIntro,#invalidVisit{font-size:.88rem;color:#cbc6bc;line-height:1.48;margin-top:8px}
+#booking details{border-block:1px solid #ffffff20}
+#booking summary{padding:13px 0;list-style:none;display:flex;align-items:center;justify-content:space-between;font-size:.95rem;font-weight:650;cursor:pointer}
+#booking summary::-webkit-details-marker{display:none}
+#booking summary:after{content:"+";font-size:1.18rem;line-height:1;color:var(--accent)}
+#booking details[open] summary:after{content:"−"}
+#booking summary:hover{color:var(--accent)}
+#booking summary:focus-visible{outline:2px solid var(--accent)}
+#eqList{display:grid;gap:10px;margin:2px 0 13px}
+#eqList div{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+#eqList dd,#eqList dt{font-size:.875rem}
+#eqList dt{color:#c7c0b3}
+#eqList dd{text-align:right;white-space:pre-line;font-weight:600;margin:0}
+#rates{display:inline-block;padding:12px 0;color:var(--accent);text-decoration:underline;text-underline-offset:3px;line-height:1.5}
+#booking h3,#countLabel{font-size:1rem;font-weight:700}
+.bookForm{display:flex;flex-direction:column;gap:17px}
+.bookForm .peopleRow{border:0;padding-top:0}
+.bookForm .stepper output{font-size:.98rem;width:83px}
+.options{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.options button{background:#ffffff06;border:1px solid #fff3;color:#e3ddcf;font-size:.88rem;min-height:39px;min-width:43px;line-height:1.3;font-weight:650;padding:7px 10px}
+.options button:hover{border-color:var(--accent)}
+.options button[aria-pressed=true]{color:var(--ink);border-color:var(--accent);background:var(--accent)}
+#layouts button{flex:1 0 auto;white-space:nowrap}
+#rateOptions{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}
+#rateOptions button{grid-column:span 2;display:grid;gap:3px;border-radius:12px;padding:10px 3px;min-width:0;font-weight:500;justify-items:center}
+#rateOptions button.period{grid-column:span 3}
+#rateOptions button:only-child,#rateOptions button:nth-child(4):last-child{grid-column:1/-1;display:flex;justify-content:space-between;padding-inline:15px}
+#rateOptions strong{font-size:1rem;letter-spacing:-.02em;white-space:nowrap}
+#rateOptions button:not([aria-pressed=true]) strong{color:var(--accent)}
+#booking #visit{margin:0}
+#booking .timing{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:12px}
+#booking label,#fixedTime{font-size:.89rem;color:#e1dcd0;min-width:0}
+#booking input:not([type=checkbox]),#booking textarea,#fixedTime{display:block;color-scheme:dark;min-width:0;width:100%;max-width:100%;border-radius:11px;color:white;background:#12110f;border:1px solid #fff2;padding:10px 12px;font:inherit;user-select:text;-webkit-user-select:text;margin-top:7px}
+#booking textarea{margin:0 0 14px;font-size:.9rem;resize:vertical}
+#booking textarea:focus{outline:1px solid var(--accent)}
+#booking input:not([type=checkbox]),#fixedTime{min-height:44px;font-size:1rem}
+#booking input[type=checkbox]{accent-color:var(--accent);width:18px;height:18px;flex:none}
+.wantParking{display:flex;align-items:center;gap:8px;margin:12px 0;cursor:pointer}
+#estimate{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#sumName{display:block;line-height:1.3;font-size:.98rem}
+#sumInfo{display:block;margin-top:4px;color:#d0cabe;font-size:.86rem}
+#sumCost{font-weight:bold;font-size:clamp(1.19rem,2.1vw,1.48rem);letter-spacing:-.03em;color:var(--accent);white-space:nowrap}
+#booking #invalidVisit{margin:0;color:#ffbca9}
+.sendActions{display:flex;gap:10px;--round:47px}
+.sendActions a:first-child{flex:1;padding:0 6px}
+.sendActions a:last-child{padding:0;width:var(--round)}
+#messenger[aria-disabled=true]{opacity:.49;cursor:default}
+#booking #bookIntro{margin:-6px 0 0;text-align:center;text-wrap:pretty}
+#booking .draftCopy{padding:1px}
+#booking .draftCopy svg{width:17px}
+#contacts p,#food p{font-size:.95rem;line-height:1.55}
+#catalog #cards{align-items:stretch}
+.catalogItem{min-width:0;display:grid;grid-template-rows:auto 1fr;align-content:start;background:#ffffff06;border:1px solid #fff2;border-radius:15px}
+.catalogItem .shot{padding:11px 12px;border-radius:14px 14px 0 0}
+.catalogItem .shot small{line-height:1.35;white-space:normal}
+.catalogItem .shot:after{box-shadow:none}
+.cardReserve{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:43px;font-weight:650;font-size:.875rem;padding:8px 11px;color:var(--accent);border-radius:0 0 14px 14px;text-align:left}
+.cardReserve:hover{background:#ffffff15}
+.cardReserve svg{flex:none;width:18px;height:18px}
+.catalogItem .shot:only-child{border-radius:14px}
+.shot .photoBadge{position:absolute;top:8px;left:9px;background:#171514c9;color:var(--accent);font-size:.76rem;padding:4px 8px;border-radius:30px}
+#marks .lilacPin{width:30px;height:30px;background:var(--accent);color:var(--ink);box-shadow:0 1px 5px #000b}
+#marks .lilacPin:before{display:none}
+.lilacPin svg{width:17px;height:17px}
+#paper{container-type:inline-size}
+.mapNine{position:absolute;display:grid;place-items:center;left:7.13%;top:86.25%;width:2.16%;height:4.7%;color:#bbae88;background:#35352e;font-size:1.65cqw;font-weight:bold;line-height:1;pointer-events:none}
+#mapRooms{max-height:15dvh;gap:6px}
+#mapRooms button{padding:8px 13px}
+#mapBookLabel{font-size:.96rem;font-weight:650;color:var(--accent);margin-bottom:-7px}
+@media(min-width:761px) and (max-width:900px){
+ #booking[open]{--g:18px}.bookGrid{grid-template-columns: .85fr 1.15fr}
+}
+@media(max-width:760px){
+ #booking[open]{width:min(540px,96vw);--g:18px}
+ .bookTop{padding:9px var(--g)}
+ .bookTop>span{font-size:.89rem}
+ .bookGrid{grid-template-columns:100%;gap:16px;padding-top:14px}
+ .bookImage{aspect-ratio:auto;height:clamp(118px,20dvh,184px)}
+ .bookHead{padding:12px 0}
+ #sampleText{margin-top:5px}
+ .bookForm{gap:14px}
+ .options{gap:5px}
+ .options button{padding:7px 8px}
+ #layouts button{min-width:46px}
+ #booking .timing{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+ .bookTop{grid-template-columns:auto 1fr auto;gap:10px}
+ .bookTop>span{text-align:center}
+ #mapRooms{max-height:20dvh}
+}
+@media(max-width:590px){
+ #finder .choices>div{grid-template-columns:1fr;gap:4px}
+ #finder .choices>div:not(.peopleRow)>h3{display:none}
+ #finder .choices{gap:7px}
+ #finder .match{gap:10px}
+ #finder .matchData strong{font-size:1rem}
+ #finder .matchData small,#finder .matchRate{font-size:.86rem}
+ .findFoot button{font-size:.845rem}
+ #finder .switches button{font-size:.86rem}
+ .cardReserve{gap:3px;padding:7px 9px;font-size:.8rem}
+ #cards .shot .photoBadge{font-size:.75rem}
+ #catalog .catalogItem .shot{padding:9px;height:130px}
+ #finder .peopleRow{padding-top:9px}
+ #finder{gap:11px}
+ #finder .matchHead{padding-top:6px}
+ #finder .stepper{gap:4px}
+ #finder .stepper output{width:78px;font-size:.91rem}
+ #finder .stepper button{width:31px;height:31px}
+ #finder .matchHead h3{font-size:.85rem}
+}
+@media(max-width:425px){
+ #booking[open]{--g:14px}
+ .bookTop>span{display:none}
+ .bookTop{grid-template-columns:1fr auto}
+ #rateOptions strong{font-size:.93rem}
+ #finder .matchHead h3{font-size:.81rem}
+ .options button{font-size:.855rem}
+ #booking #sumName{font-size:.875rem}
+ #booking input:not([type=checkbox]),#fixedTime{padding:8px 4px}
+ #finder .matchData strong{font-size:.93rem}
+}
+@media(max-height:700px){#matches{overflow:visible;max-height:none}#finder[open]{display:block}.bookTop{padding-block:7px}}
+@media(max-height:460px){#booking[open]{--g:14px}#booking .bookImage{height:110px}}
+
+.topEnd{justify-self:end;display:flex;align-items:center;gap:8px;--round:36px}
+#copyRoom{color:var(--accent);border:1px solid #fff3}
+#copyRoom svg{width:17px}
+#copyRoom:hover,.topEnd .close:hover{background:#ffffff18}
+#linkFeedback{position:sticky;top:60px;z-index:4;background:var(--accent);color:var(--ink);font-size:.875rem;padding:10px 15px;text-align:center;font-weight:650;margin:0!important}
+#linkFeedback input{color:var(--ink)}
+#mapView{background:#292822}
+#mapRooms{scrollbar-width:thin}
+#mapRooms button[aria-pressed=true]:hover,.filters button[aria-pressed=true]:hover{color:var(--ink)}
+#booking .fallbackCopy{user-select:text}
+@media(min-width:761px) and (max-width:920px),(max-width:492px){
+ #layouts[data-size="6"]{display:grid;grid-template-columns:1.26fr 1fr 1fr 1fr}
+ #layouts[data-size="6"] button:first-child{grid-row:1/3;border-radius:13px}
+ #layouts[data-size="4"]{display:grid;grid-template-columns:1.32fr repeat(4,1fr)}
+ #layouts[data-size="4"] button{min-width:0;padding:7px 2px}
+}
+@media(max-width:540px){
+ .bookTop>span{display:none}
+ .bookTop{grid-template-columns:1fr auto}
+ #linkFeedback{top:52px}
+}
+@media(max-width:370px){
+ #layouts[data-size="4"]{grid-template-columns:1.2fr 1fr 1fr}
+ #layouts[data-size="4"] button:first-child{grid-row:1/3;border-radius:13px}
+}
+
+/* Showcase and device picker */
+#gearOpen{position:absolute;inset:0 auto auto 0;z-index:2;white-space:nowrap;gap:10px;font-size:.92rem;font-weight:700;color:var(--accent);height:52px;padding:5px 13px 5px 5px;background:#1a1714da;box-shadow:inset 0 0 0 1px #ffedc676,0 6px 26px #0006;transition:opacity .2s,background .2s}
+#gearOpen i{display:grid;place-items:center;background:var(--accent);color:#241f19;border-radius:50%;width:42px;height:42px}
+#gearOpen i svg{width:24px;height:24px}
+#gearOpen>svg{width:15px}
+#gearOpen.iconOnly{padding:5px}
+#gearOpen.iconOnly>:not(i),.focus #gearOpen{display:none}
+.idle #gearOpen{opacity:0;pointer-events:none}
+#gearOpen:hover{background:#342f25}
+#toShowcase{color:var(--accent)}
+#orderGear{display:flex;width:100%;padding:12px 14px;gap:12px;border:1px solid #fdedc733;background:#fdedc709;color:var(--accent);border-radius:14px;text-align:left;justify-content:flex-start}
+#orderGear:hover{background:#fdedc716}
+#orderGear span{flex:1;min-width:0;font-size:.92rem}
+#orderGear small{display:block;color:#e3ddcf;margin-top:.24em;font-size:.84rem;overflow-wrap:anywhere}
+#orderGear>svg:last-child{width:15px}
+#gear[open]{--side:28px;display:flex;flex-direction:column;gap:0;overflow:hidden;padding:0;width:min(1140px,94vw);height:min(930px,91dvh);max-height:95dvh;background:#1b1917;color:#fff;line-height:1.35}
+#gear>*{margin:0!important;flex:none}
+.gearIntro{padding:22px var(--side) 4px}
+#gearTitle{color:var(--accent);font-size:clamp(23px,2.4vw,36px);line-height:1.12;text-wrap:balance}
+#gearTip{font-size:.92rem;color:#d4cfc5;margin:6px 0 0}
+#gear .dialogHead{gap:10px}
+.gearControls{display:flex;gap:16px;align-items:center;padding:11px var(--side) 17px}
+#gearNav{display:flex;flex:1;justify-content:flex-start;align-items:center;gap:6px;overflow:auto;scrollbar-width:none;min-width:0}
+#gearNav button{border:1px solid #ffffff24;background:#ffffff06;padding:0 13px;gap:7px;min-height:40px;font-size:.9rem;font-weight:700}
+#gearNav button small{font-size:.8rem;opacity:.72;font-weight:600}
+#gearNav button:hover,#gearBasket:hover{background:#fff2}
+#gearNav button[aria-pressed=true],#gearBasket[aria-pressed=true]{background:var(--accent);color:var(--ink)}
+#gearNav button:focus-visible{outline-offset:-3px}
+#gearNav button[aria-pressed=true]:focus-visible{outline-color:var(--ink)}
+#gear .search{width:clamp(210px,21vw,292px);height:42px;border-radius:24px;gap:9px;color-scheme:dark;padding-inline:14px}
+#gear .search input{font-size:.92rem;min-width:0}
+#gear .search input::placeholder{color:#c6c1b6}
+#gear .search svg{width:18px;height:18px}
+#gear #gearList{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-content:start;grid-auto-rows:max-content;gap:14px;overflow-y:auto;scrollbar-width:thin;overscroll-behavior:contain;padding:4px var(--side) 18px;scroll-padding-block:6px}
+#gearList:focus-visible{outline:1px solid #fdedc780;outline-offset:-1px}
+.gearCard{min-height:max-content;overflow:hidden;position:relative;text-align:left;flex-direction:column;align-items:flex-start;justify-content:flex-start;padding:0 17px 15px;gap:9px;border-radius:19px;border:1px solid #ffffff20;background:#24221e;line-height:1.37;min-width:0;transition:border-color .15s,background .15s}
+.gearPhoto{flex:none;height:clamp(166px,22vh,221px);width:calc(100% + 34px);position:relative;margin:0 -17px 2px;background:#282621;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.gearPhoto img{height:123%;width:auto;flex:none;transform:translateY(3%)}
+.gearCard:is([data-group="1"],[data-group="3"],[data-group="4"]) img{height:auto;width:132%;max-width:430px;transform:translateY(5%)}
+.gearCard[data-group="2"] img{height:128%}
+.gearPhoto:after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,transparent 77%,#24221e)}
+.gearCard strong{font-size:1.02rem;line-height:1.23;letter-spacing:-.012em;overflow-wrap:anywhere;text-wrap:pretty}
+.gearInfo{color:#d4cfc7;font-size:.855rem;line-height:1.48;padding-bottom:5px;text-wrap:pretty}
+.gearToggle{margin-top:auto;display:inline-flex;align-items:center;gap:7px;color:var(--accent);font-size:.85rem;font-weight:700}
+.gearToggle svg{border-radius:50%;width:24px;height:24px;border:1px solid #fdedc751;padding:3px}
+.gearCard[aria-pressed=true]{border-color:var(--accent);background:#302d25}
+.gearCard[aria-pressed=true] .gearToggle svg{color:var(--ink);background:var(--accent);stroke-width:2.5}
+.gearCard[aria-pressed=true] .gearPhoto:after{background:linear-gradient(to bottom,transparent 77%,#302d25)}
+@media(hover:hover){.gearCard:hover{border-color:var(--accent)}.gearCard:hover img{filter:brightness(1.09)}}
+.gearResults,.gearEmpty{grid-column:1/-1;color:var(--accent);display:flex;justify-content:space-between;align-items:center;gap:10px;padding-block:4px}
+.gearResults button,#gearClear{font-size:.86rem;text-decoration:underline;text-underline-offset:.24em;min-height:36px;color:#ded6c6}
+#gearFoot{border-top:1px solid #ffffff20;padding:15px var(--side);background:#201e1a;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.gearTools,.gearActions,#gearBasket{display:flex;align-items:center;gap:10px}
+#gearBasket{height:41px;padding:0 12px;gap:9px;font-size:.91rem;font-weight:bold;color:var(--accent)}
+#gearBasket svg{width:18px}
+#gearBasket:disabled{opacity:.82}
+#gearQty{min-width:23px;border:1px solid #ffedc863;border-radius:24px;padding:1px 5px;font-size:.81rem}
+#gearBasket[aria-pressed=true] #gearQty{border-color:#14110d5c}
+#gearFoot .action{height:44px;font-size:.89rem;padding:0 17px}
+@media(max-width:1060px){
+ #gear[open]{--side:20px}
+ #gear #gearList{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #gearNav button{padding-inline:10px;gap:5px;font-size:.84rem}
+ #gearFoot .action{font-size:.84rem;padding:0 13px}
+}
+@media(max-width:930px){
+ .gearControls{display:grid;gap:10px;padding-block:8px 12px}
+ #gear .search{width:100%;height:39px}
+ #gearNav{margin:0 calc(-1 * var(--side));padding:0 var(--side)}
+ #gear .search input{font-size:16px}
+}
+@media(max-width:760px){
+ #gear[open]{--side:15px;width:96vw;height:95dvh}
+ .gearIntro{padding-top:14px}
+ #gear #gearList{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ #gearFoot{flex-wrap:wrap;gap:5px;padding-block:8px 12px}
+ .gearActions,.gearTools{justify-content:space-between;width:100%;gap:6px}
+ #gearBasket{height:35px;padding-inline:8px}
+ #gearFoot .action{flex:auto;font-size:.81rem;padding:0 8px;gap:5px}
+ #gearFoot .action svg{display:none}
+ #gearTip{font-size:.82rem}
+ #gearNav button{min-height:37px}
+}
+@media(max-width:560px){
+ #gear[open]{width:100%;height:100dvh;max-width:100%;max-height:100dvh;border:none;border-radius:0;padding:max(0px,env(safe-area-inset-top)) 0 max(0px,env(safe-area-inset-bottom))}
+ #gear #gearList{grid-template-columns:1fr}
+ .gearCard{display:grid;grid-template-columns:min(25vw,112px) 1fr;grid-template-rows:auto auto 1fr;align-content:center;gap:7px 12px;padding:12px 12px 12px 0;border-radius:15px}
+ .gearCard strong{font-size:.92rem}
+ .gearInfo{font-size:.81rem;padding-bottom:0}
+ .gearToggle{font-size:.81rem;align-self:end}
+ .gearPhoto{grid-area:1/1/4/2;width:100%;height:auto;min-height:110px;margin:-12px 0;align-self:stretch}
+ .gearPhoto img,.gearCard[data-group="2"] img{position:absolute;width:120%;height:auto;max-height:154%;object-fit:contain}
+ .gearCard:is([data-group="1"],[data-group="3"],[data-group="4"]) img{width:154%}
+ .gearPhoto:after,.gearCard[aria-pressed=true] .gearPhoto:after{background:none}
+ #gearTip{margin-top:7px}
+ #gearFoot .action{white-space:normal;line-height:1.15;text-align:center;text-wrap:balance}
+ .gearCard:focus-visible{outline-offset:-3px}
+ #catalog .dialogFoot button{font-size:.78rem;padding:0 9px;gap:4px}
+ #catalog .dialogFoot svg{width:16px}
+ #gearOpen:not(.iconOnly){font-size:.82rem;height:46px;padding:4px 11px 4px 4px;gap:7px}
+ #gearOpen:not(.iconOnly) i{width:38px;height:38px}
+}
+@media(max-width:430px){
+ #catalog .dialogFoot button{padding-inline:8px;font-size:.76rem}
+ #catalog .dialogFoot #toMap svg{display:none}
+}
+@media(max-width:364px){
+ #catalog .dialogFoot button{padding-inline:5px;font-size:.71rem}
+ #catalog .dialogFoot #toShowcase svg{display:none}
+ #gear[open]{--side:11px}
+ #gearOpen:not(.iconOnly){font-size:.75rem;gap:5px}
+ #gearTitle{font-size:20px}
+ #gearTip{font-size:.77rem}
+}
+@media(max-height:540px){
+ #gear[open]{--side:16px;display:block;overflow:auto;height:96dvh}
+ #gear .gearIntro{padding-top:8px}
+ #gearTitle{font-size:21px}
+ #gear .gearControls{display:flex;flex-wrap:wrap;gap:7px}
+ #gearNav{margin:0;padding:0;flex:1 1 540px}
+ #gear .search{width:auto;flex:1 1 185px;min-width:0}
+ #gear #gearList{overflow:visible}
+ #gearFoot{position:sticky;bottom:0;padding-block:6px}
+ #gearFoot .action{height:37px}
+ .gearPhoto{height:143px}
+ #gearTip{font-size:.81rem}
+}
+@media(max-height:540px) and (max-width:760px){
+ #gearFoot{flex-wrap:nowrap}
+ .gearActions,.gearTools{width:auto}
+ #gearFoot .action{font-size:.77rem;white-space:normal;text-align:center}
+ #gearClear{font-size:.75rem}
+ #gearBasket{font-size:.8rem;gap:4px}
+ #gearBasket svg{display:none}
+}
+@media(max-height:540px) and (max-width:560px){#gearFoot{flex-wrap:wrap;position:static}.gearTools,.gearActions{width:100%}.gearPhoto{height:auto}}
+/* Keep all five categories visible on narrow screens. */
+@media(max-width:645px) and (min-height:541px){
+ #gearNav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:0;padding:0}
+ #gearNav button{flex:1 0 auto;min-height:36px;font-size:.81rem;padding:0 10px}
+ #gearNav button small{font-size:.76rem}
+ #gearNav button:nth-child(-n+3){min-width:28%}
+ #gearNav button:nth-child(n+4){min-width:43%}
+}
+@media(max-width:380px) and (min-height:541px){
+ #gearNav button{font-size:.78rem;gap:4px;padding-inline:5px}
+ #gearNav button:nth-child(-n+3){min-width:0}
+ #gearTip{font-size:.76rem}
+}
+@media(max-width:330px) and (min-height:541px){#gearNav button small{display:none}}
+
 </style>
 </head>
 <body>
@@ -523,6 +811,9 @@ header,footer,#return,#tools,#pins,#wake{transition:opacity .32s ease}
   <symbol viewBox="0 0 24 24" id="i-adjust"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
   <symbol viewBox="0 0 24 24" id="i-info"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></symbol>
   <symbol viewBox="0 0 24 24" id="i-detail"><path d="M4 8V5a1 1 0 0 1 1-1h3m8 0h3a1 1 0 0 1 1 1v3m0 8v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><path d="m12 6 6 12H6zM12 6v12"/></symbol>
+  <symbol viewBox="0 0 24 24" id="i-mouse"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 2v3m0 1v3m-7 2h14"/></symbol>
+  <symbol viewBox="0 0 24 24" id="i-bag"><path d="M4.6 7h14.8l1.3 13q.1 1-1 1H4.4q-1 0-1-1zM9 10V6a3 3 0 0 1 6 0v4"/></symbol>
+  <symbol viewBox="0 0 24 24" id="i-tick"><path d="m4 12 5 5 11-11"/></symbol>
   <symbol viewBox="0 0 24 24" id="i-pc"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M12 17v3m-4 0h8"/></symbol>
   <symbol viewBox="0 0 24 24" id="i-pad"><path d="M7.5 6h9c2.6 0 3.8 1.6 4.4 4.6l1 5.2c.6 3.1-1.6 4.2-3.8 2.2l-2.8-2.7H8.7L5.9 18c-2.2 2-4.4.9-3.8-2.2l1-5.2C3.7 7.6 4.9 6 7.5 6Z"/><path d="M6 11h4m-2-2v4m7-1v.15M18 10v.15"/></symbol>
   <symbol viewBox="0 0 24 24" id="i-controls"><path d="M3 4h18M3 20h18M4 12h.2M12 12h.2M20 12h.2"/></symbol>
@@ -535,6 +826,7 @@ header,footer,#return,#tools,#pins,#wake{transition:opacity .32s ease}
 <main id="viewer" tabindex="0" aria-label="Панорама 360°. Вращайте мышью, пальцем или клавишами со стрелками.">
  <div id="surface" aria-hidden="true"></div>
  <div class="shade"></div>
+ <button id="gearOpen" hidden class="glass" aria-label="Каталог периферии" aria-haspopup="dialog" aria-controls="gear" title="Каталог периферии"><i><svg aria-hidden="true"><use href="#i-mouse"/></svg></i><span>Каталог периферии</span><svg aria-hidden="true"><use href="#i-next"/></svg></button>
  <div id="tips" hidden>
   <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h6m-3-3L2 7l3 3m11-3h6m-3-3 3 3-3 3M7 17l-2-2c-1.6-1.7.2-3.6 2-2.4l2.8 2V7.2a1.65 1.65 0 0 1 3.3 0v5.1l1.5-.3c1-.2 1.6.1 2.2.6l1.6.9c1.4.8 1.3 2.2 1 3.5l-1.1 4h-7.5Z"/></svg>Потяните панораму</div>
   <div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg>Нажмите на точку</div>
@@ -588,61 +880,144 @@ header,footer,#return,#tools,#pins,#wake{transition:opacity .32s ease}
  </nav>
 </footer>
 <button id="wake" class="glass round" title="Показать управление" aria-label="Показать управление"><svg aria-hidden="true"><use href="#i-controls"/></svg></button>
-<dialog id="finder" aria-labelledby="finderTitle">
- <div class="dialogHead"><h2 id="finderTitle">Подобрать комнату</h2><button type="button" class="round close" aria-label="Закрыть"><svg aria-hidden="true"><use href="#i-cross"/></svg></button></div>
- <div class="peopleRow"><h3>Сколько вас?</h3>
-  <div class="stepper"><button id="fewer" aria-label="Уменьшить число гостей"><svg aria-hidden="true"><use href="#i-minus"/></svg></button><output id="party">2</output><button id="extra" aria-label="Увеличить число гостей"><svg aria-hidden="true"><use href="#i-plus"/></svg></button></div>
+<dialog id="gear" aria-labelledby="gearTitle" aria-describedby="gearTip">
+ <div class="gearIntro">
+  <div class="dialogHead">
+   <h2 id="gearTitle">Каталог доступных периферий</h2>
+   <button class="round close" aria-label="Закрыть каталог"><svg aria-hidden="true"><use href="#i-cross"/></svg></button>
+  </div>
+  <p id="gearTip">Выберите устройства для игры. Ассистент подтвердит их наличие на время визита.</p>
  </div>
+ <div class="gearControls">
+  <div id="gearNav" role="group" aria-label="Категории устройств"></div>
+  <label class="search"><svg aria-hidden="true"><use href="#i-find"/></svg><input id="gearSearch" type="search" placeholder="Поиск по каталогу" aria-label="Поиск по всему каталогу" autocomplete="off"></label>
+ </div>
+ <div id="gearList" role="region" aria-label="Модели" tabindex="0"></div>
+ <div id="gearFoot">
+  <div class="gearTools">
+   <button id="gearBasket" aria-pressed="false"><svg aria-hidden="true"><use href="#i-bag"/></svg>Мой набор <span id="gearQty" aria-live="polite">0</span></button>
+   <button id="gearClear" hidden>Очистить</button>
+  </div>
+  <div class="gearActions">
+   <button id="gearToRooms" class="action glass">Подобрать комнату</button>
+   <a id="gearAsk" target="_blank" rel="noopener" class="action gold"><svg aria-hidden="true"><use href="#i-chat"/></svg>Написать ассистенту</a>
+   <button id="gearReturn" class="action gold" hidden>Вернуться к заявке</button>
+  </div>
+ </div>
+</dialog>
+
+<dialog id="finder" aria-labelledby="finderTitle">
+ <div class="dialogHead"><h2 id="finderTitle">Подобрать комнату</h2><button class="round close" aria-label="Закрыть"><svg aria-hidden="true"><use href="#i-cross"/></svg></button></div>
  <div class="choices">
-  <div><h3>На чём играете?</h3><div id="platform" role="group" aria-label="Платформа" class="switches"><button data-value="pc"><svg aria-hidden="true"><use href="#i-pc"/></svg>ПК</button><button data-value="ps"><svg aria-hidden="true"><use href="#i-pad"/></svg>PS5</button><button data-value="any">Любая</button></div></div>
-  <div><h3>Где хотите играть?</h3><div id="privacy" role="group" aria-label="Формат" class="switches"><button data-value="private">Отдельно</button><button data-value="open">Общий зал</button><button data-value="any">Везде</button></div></div>
+  <div class="peopleRow"><h3>Число гостей</h3>
+   <div class="stepper"><button id="fewer" aria-label="Уменьшить число гостей"><svg aria-hidden="true"><use href="#i-minus"/></svg></button><output id="party">Любое число</output><button id="extra" aria-label="Увеличить число гостей"><svg aria-hidden="true"><use href="#i-plus"/></svg></button></div>
+  </div>
+  <div><h3>Платформа</h3><div id="platform" role="group" aria-label="Платформа" class="switches"><button data-value="any">Любая</button><button data-value="pc"><svg aria-hidden="true"><use href="#i-pc"/></svg>ПК</button><button data-value="ps"><svg aria-hidden="true"><use href="#i-pad"/></svg>PS5</button></div></div>
+  <div><h3>Формат</h3><div id="privacy" role="group" aria-label="Формат" class="switches"><button data-value="any">Все</button><button data-value="private">Отдельно</button><button data-value="open">Общий зал</button></div></div>
+  <div><h3>Этаж</h3><div id="level" role="group" aria-label="Этаж" class="switches"><button data-value="0">Все</button><button data-value="1">1 этаж</button><button data-value="2">2 этаж</button><button data-value="3">3 этаж</button></div></div>
  </div>
  <div class="matchHead"><h3 id="matchTitle" aria-live="polite"></h3><button id="clearPick">Сбросить</button></div>
  <div id="matches" aria-label="Подходящие комнаты"></div>
  <div id="noMatch" hidden><p id="reason"></p><button class="gold action" id="nearMatch">Все варианты</button></div>
-</dialog>
-<dialog id="equipment" aria-labelledby="eqName">
- <div class="hero"><img alt="" id="eqPhoto"><div class="eqHead"><p id="eqMeta"></p><h2 id="eqName"></h2></div><button type="button" class="round close" aria-label="Закрыть"><svg aria-hidden="true"><use href="#i-cross"/></svg></button></div>
- <div class="inside">
-  <div class="eqNumbers"><div><small>Вместимость</small><strong id="eqCount"></strong></div><div><small id="eqCostHead">За комнату</small><strong id="eqCost"></strong></div></div>
-  <div id="layouts" class="switches" role="group" aria-label="Другой вариант комнаты"></div>
-  <dl id="eqList"></dl>
-  <a id="rates" target="_blank" rel="noopener">Тарифы и пакеты на сайте RES SPACE</a>
- </div>
- <div class="eqActions"><button id="changeRoom" class="action glass"><svg aria-hidden="true"><use href="#i-adjust"/></svg>Подобрать</button><button id="reserve" class="action gold"><svg aria-hidden="true"><use href="#i-date"/></svg>Забронировать</button></div>
+ <div class="findFoot"><button id="loungeBook">Столик в лаунже</button><button id="visitInfo">Контакты и парковка</button></div>
 </dialog>
 <dialog id="catalog" aria-label="Все зоны">
  <div class="dialogHead"><h2>Все зоны</h2><button class="action pick" id="catalogPick"><svg aria-hidden="true"><use href="#i-adjust"/></svg>Подобрать комнату</button><button class="round close" aria-label="Закрыть"><svg><use href="#i-cross"/></svg></button></div>
- <div class="search"><svg><use href="#i-find"/></svg><input id="query" type="search" placeholder="Название, этаж или формат игры" aria-label="Найти зону" autocomplete="off"></div>
+ <div class="search"><svg><use href="#i-find"/></svg><input id="query" type="search" placeholder="Название, этаж или номер комнаты" aria-label="Найти зону" autocomplete="off"></div>
  <div id="filters" class="filters"></div><div id="cards"></div>
- <div class="dialogFoot"><button id="goStart" class="glass action">К ресепшену</button><button id="toMap" class="gold action"><svg><use href="#i-map"/></svg>План этажа</button></div>
+ <div class="dialogFoot"><button id="goStart" class="glass action">К ресепшену</button><button class="glass action" id="toShowcase"><svg aria-hidden="true"><use href="#i-mouse"/></svg>Витрина</button>
+<button id="toMap" class="gold action"><svg><use href="#i-map"/></svg>План этажа</button></div>
 </dialog>
 <dialog id="floorMap" aria-label="План этажа">
  <div class="dialogHead"><h2>План этажа</h2><button class="round close" aria-label="Закрыть"><svg><use href="#i-cross"/></svg></button></div>
  <div class="mapbar"><nav id="mapTabs" class="filters" aria-label="Выбор плана"></nav><div class="mapZoom"><button id="mapLess" class="round" aria-label="Уменьшить план"><svg><use href="#i-minus"/></svg></button><button id="mapMore" class="round" aria-label="Увеличить план"><svg><use href="#i-plus"/></svg></button></div></div>
  <div id="mapView"><div id="paper"><img id="plan" alt="Схема помещений" draggable="false"><div id="marks"></div></div></div>
  <div class="mapInfo"><button id="here"><span></span>Вы здесь</button><div id="mapName"></div></div>
+ <h3 id="mapBookLabel">Бронирование на этаже</h3>
  <div id="mapRooms" class="filters"></div>
 </dialog>
-<dialog id="booking" class="compact" aria-label="Бронирование">
- <div class="dialogHead"><h2>Забронировать</h2><button class="round close" aria-label="Закрыть"><svg><use href="#i-cross"/></svg></button></div>
- <div id="reservation" hidden>
-  <h3 id="reserveTitle"></h3>
-  <p id="reserveDesc"></p>
-  <button id="bookDetails">Оснащение и цены</button>
+<dialog id="booking" aria-labelledby="reserveTitle">
+ <div class="bookTop">
+   <button id="bookPick"><svg aria-hidden="true"><use href="#i-grid"/></svg>Все варианты</button>
+   <span>Заявка на бронь</span>
+   <div class="topEnd"><button id="copyRoom" class="round" aria-label="Скопировать ссылку на комнату" title="Скопировать ссылку на комнату"><svg aria-hidden="true"><use href="#i-link"/></svg></button>
+   <button class="round close" aria-label="Закрыть"><svg aria-hidden="true"><use href="#i-cross"/></svg></button></div>
  </div>
- <p id="bookIntro">Выберите удобный способ связи с администратором RES SPACE.</p>
- <button class="action glass" id="bookPick"><svg aria-hidden="true"><use href="#i-adjust"/></svg>Подобрать комнату</button>
- <a id="messenger" href="https://t.me/res_space_assistant" target="_blank" rel="noopener" class="action gold"><svg><use href="#i-chat"/></svg>Написать в Telegram</a>
- <button class="draftCopy" id="copyBooking"><svg aria-hidden="true"><use href="#i-link"/></svg>Скопировать текст заявки</button>
- <a href="tel:+78122202010" class="glass action"><svg><use href="#i-phone"/></svg>+7 (812) 220-20-10</a>
- <a href="https://res-space.ru/game-zones" target="_blank" rel="noopener" class="link">Все зоны и цены на сайте RES SPACE</a>
- <p class="address">Санкт-Петербург, наб. реки Мойки, 60В</p>
+ <p id="linkFeedback" role="status" hidden></p>
+ <div class="bookGrid">
+  <section class="bookStory">
+   <div class="bookImage">
+    <img alt="" id="eqPhoto">
+    <button id="seeRoom" class="glass action"><svg aria-hidden="true"><use href="#i-spin"/></svg><span>Осмотреть 360°</span></button>
+    <span id="justPhoto" hidden>Фото комнаты</span>
+   </div>
+   <div class="bookHead"><p id="eqMeta"></p><h2 id="reserveTitle"></h2>
+   <p id="reserveDesc"></p><p id="sampleText"></p></div>
+   <details id="equipment">
+    <summary>Оснащение и игры</summary>
+    <dl id="eqList"></dl>
+    <p id="eqExtra"></p>
+    <a id="rates" target="_blank" rel="noopener">Все игры и тарифы на сайте RES SPACE</a>
+   </details>
+  </section>
+  <section class="bookForm">
+   <div id="roomLine">
+    <h3 id="layoutsLabel">Номер комнаты</h3>
+    <div id="layouts" class="options" role="group" aria-labelledby="layoutsLabel"></div>
+   </div>
+   <div class="peopleRow"><h3 id="countLabel">Гости</h3>
+    <div class="stepper"><button id="guestMinus" aria-label="Убрать гостя"><svg aria-hidden="true"><use href="#i-minus"/></svg></button><output id="guestCount"></output><button id="guestPlus" aria-label="Добавить гостя"><svg aria-hidden="true"><use href="#i-plus"/></svg></button></div>
+   </div>
+   <div id="rateLine">
+    <h3 id="rateHeader">Тариф</h3>
+    <div id="rateOptions" class="options" role="group" aria-labelledby="rateHeader"></div>
+    <p id="priceNote" hidden></p>
+   </div>
+   <button id="orderGear" type="button" aria-haspopup="dialog" aria-controls="gear">
+    <svg aria-hidden="true"><use href="#i-mouse"/></svg>
+    <span><b id="orderGearLabel">Добавить периферию</b><small hidden id="orderGearText"></small><small hidden id="gearPlayNote">Для PS5 Pro в заявку входит только DualSense. Остальные устройства сохранены в наборе.</small></span>
+    <svg aria-hidden="true"><use href="#i-next"/></svg>
+   </button>
+   <details id="visit"><summary>Дата, время и пожелания</summary>
+    <div class="timing">
+     <label>Дата визита<input id="dateWanted" type="date"></label>
+     <label id="timeLabel">Начало, мск<input id="timeWanted" type="time"></label>
+     <span id="fixedTime" hidden></span>
+    </div>
+    <p id="timingHint">Открыто с 12:00 до 06:00. После полуночи укажите фактическую дату начала.</p>
+    <label class="wantParking"><input type="checkbox" id="wantParking">Уточнить наличие парковки</label>
+    <textarea id="bookNote" aria-label="Пожелания" rows="2" maxlength="220" placeholder="Например, нужна определённая игра"></textarea>
+   </details>
+   <div id="estimate" aria-live="polite"><div><strong id="sumName"></strong><small id="sumInfo"></small></div><strong id="sumCost"></strong></div>
+   <p id="invalidVisit" role="alert" hidden></p>
+   <div class="sendActions">
+    <a id="messenger" target="_blank" rel="noopener" class="action gold"><svg aria-hidden="true"><use href="#i-chat"/></svg>Открыть Telegram</a>
+    <a href="tel:+78122202010" class="glass action" aria-label="Позвонить в RES SPACE" title="+7 (812) 220-20-10"><svg aria-hidden="true"><use href="#i-phone"/></svg></a>
+   </div>
+   <button class="draftCopy" id="copyBooking"><svg aria-hidden="true"><use href="#i-link"/></svg>Скопировать текст заявки</button>
+   <textarea class="fallbackCopy" id="draft" aria-label="Текст заявки" readonly hidden></textarea>
+   <p id="bookIntro">Отправьте текст в чате. Администратор подтвердит наличие, время и сумму. Вход 18+.</p>
+  </section>
+ </div>
 </dialog>
-<dialog id="food" class="compact" aria-label="Меню лаунжа">
- <div class="dialogHead"><h2>Меню лаунжа</h2><button class="round close" aria-label="Закрыть"><svg><use href="#i-cross"/></svg></button></div>
- <a class="action gold" href="https://res-space.ru/lounge#menu" target="_blank" rel="noopener">Меню на сайте RES SPACE</a>
+<dialog id="contacts" class="compact" aria-labelledby="contactHeading">
+ <div class="dialogHead"><h2 id="contactHeading">Как нас найти</h2><button class="round close" aria-label="Закрыть"><svg aria-hidden="true"><use href="#i-cross"/></svg></button></div>
+ <div><h3>Набережная реки Мойки, 60В</h3><p>Санкт-Петербург · 12:00–06:00 · 18+</p></div>
+ <p>Заезд с переулка Гривцова. Уточните у ассистента наличие мест и условия частной парковки.</p>
+ <a class="action gold" href="https://res-space.ru/contacts" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-map"/></svg>Карта и маршрут</a>
+ <a class="action glass" href="tel:+78122202010"><svg aria-hidden="true"><use href="#i-phone"/></svg>+7 (812) 220-20-10</a>
+ <a class="link" href="https://t.me/res_space_assistant" target="_blank" rel="noopener">Написать ассистенту</a>
+ <a class="link" href="https://res-space.ru/events" target="_blank" rel="noopener">Организовать мероприятие</a>
+ <button class="action glass" id="contactPick">Подобрать комнату</button>
+</dialog>
+<dialog id="food" class="compact" aria-label="Лаунж и меню">
+ <div class="dialogHead"><h2>Лаунж и меню</h2><button class="round close" aria-label="Закрыть"><svg><use href="#i-cross"/></svg></button></div>
+ <p>2 этаж · Ресторан и бар. Можно попросить ассистента забронировать столик или заказать блюда и напитки в игровую комнату.</p>
+ <a class="action gold" target="_blank" rel="noopener" id="tableLink"><svg aria-hidden="true"><use href="#i-chat"/></svg>Запросить столик в Telegram</a>
+ <a class="action glass" href="https://res-space.ru/lounge#menu" target="_blank" rel="noopener">Меню на сайте RES SPACE</a>
  <a class="action glass" href="media/document.pdf" target="_blank" rel="noopener">Меню из тура · PDF</a>
+ <button class="action glass" id="foodPick">Выбрать игровую зону</button>
+ <button id="foodInfo">Контакты и парковка · 18+</button>
 </dialog>
 <dialog id="manualCopy" class="compact" aria-label="Ссылка на ракурс">
  <div class="dialogHead"><h2>Ссылка на ракурс</h2><button class="round close" aria-label="Закрыть"><svg><use href="#i-cross"/></svg></button></div>
@@ -2313,7 +2688,7 @@ window.tour={
     "name": "Лиловый мост",
     "pitch": 0,
     "yaw": 50,
-    "caption": "Сейчас там гость, бронируйте и вы."
+    "caption": "PS5 Pro · Фото и бронирование"
    }
   }
  },
@@ -3338,76 +3713,123 @@ window.createPanorama=function(host,refresh){
 })();
 
 ;
-/* RES SPACE. Published base rates for one hour, checked 24 Dec 2026.
-   The administrator confirms prices and availability. PC prices in open
-   halls are per workstation. Rubinshteyna is an hourly deposit. */
+/* Booking inventory, independent of the camera positions. RES SPACE, 28 Dec 2026.
+   Source slugs lead to each format's rate table, game catalogue and equipment.
+   Rates in RUB per billing unit. Null means price on request, absent means no such package. */
 (function(){
 'use strict';
 const data=window.tour;
-// zone, PC seats, max guests, hourly rate, billing, page, screen, optional note
-const table=[
- [14,10,10,450,'seat','ploschad-vosstania',0,'Общий игровой зал'],
- [11,10,10,450,'seat','ploschad-pobedy',0,'Общий зал без курения'],
- [73,1,1,950,'room','millionnaya-solo'],
- [72,2,2,1700,'room','millionnaya-duo'],
- [75,3,3,2500,'room','millionnaya-trio'],
- [97,1,1,1200,'room','nevskiy-solo'],
- [93,2,2,2300,'room','nevskiy-duo'],
- [114,3,3,3450,'room','nevskiy-trio'],
- [98,5,5,4500,'room','admiralteiskaya',0,'Буткемп'],
- [9,5,5,6500,'room','toksovo',0,'Буткемп'],
- [106,10,14,15000,'room','dvortsovaya-ploshhad','4K · 75″','Приватный зал для игры 5 × 5'],
- [94,0,6,1500,'room','rozoviy-most','TV','Отдельная комната'],
- [112,0,6,1500,'room','anichkov-most','4K · 75″','Отдельная комната'],
- [117,0,6,1500,'room','zeleniy-most','4K · 75″','Отдельная комната'],
- [71,0,6,1500,'room','krasniy-most','4K · 75″','Отдельная комната'],
- [85,0,10,10000,'deposit','rubinshteyna','QLED 4K · 75″','Приватный лаунж']
-];
-const numbers={72:2,73:3,93:1,97:4,102:7,103:8,114:11,115:12};
-const money=value=>new Intl.NumberFormat('ru-RU').format(value)+' ₽';
+const money=n=>new Intl.NumberFormat('ru-RU').format(n)+' ₽';
 const people=n=>n+' '+(n===1?'гость':n<=4?'гостя':'гостей');
-const byId={};
-for(const [zone,seats,max,rate,billing,page,tv,note] of table){
- const z=data.zones.find(z=>z.id===zone);
- const points=Object.values(data.scenes).filter(s=>s.zone===zone);
- const variants=points.filter(s=>numbers[s.id]).map(s=>s.id);
- for(const s of points){
-  const n=numbers[s.id];
-  byId[s.id]={zone,id:s.id,name:z.name,floor:z.floor,number:n,
-   title:z.name+(n?' · № '+n:''),seats,max,rate,billing,tv,note:note||'Приватная комната',
-   source:'https://res-space.ru/'+page,variants,
-   price:money(rate)+' / ч'+(billing==='seat'?' за ПК':billing==='deposit'?' · депозит':''),
-   units:[seats?seats+' ПК':'',tv?'PS5 Pro':''].filter(Boolean).join(' + '),
-   place:max===1?'1 гость':'до '+(max===2?'2 гостей':max+' гостей')};
- }
+const packages={
+ h1:['1 час','Пролог',1],h3:['3 часа','Прайм тайм',3],h5:['5 часов','Погружение',5],
+ day:['Дневной буст','12:00–17:00',5],night:['Миднайт рейд','22:00–06:00',8]
+};
+const hall={h1:450,h3:1200,h5:1800,day:1400,night:2500};
+const bridge={h1:1500,h3:3800,h5:6000,day:3800,night:7500};
+const privateRoom='Приватная комната';
+const bridgeNote='Приватная комната с PS5 Pro';
+const lilac={id:'lilac',floor:3,name:'Лиловый мост',type:'PlayStation',detail:'Комната с PS5 Pro'};
+const zones=[...data.zones,lilac];
+const catalog=Object.create(null),byId=Object.create(null);
+function add(zone,slug,seats,max,prices,note,options={}){
+ const item=zones.find(z=>z.id===zone);
+ const {billing='room',numbers=[],tv=null,min=1}=options;
+ const units=[seats?seats+' ПК':'',tv?'PS5 Pro':''].filter(Boolean).join(' + ');
+ const place=max===1?'1 гость':min>1?min+'–'+max+' гостей':'до '+max+' гостей';
+ const rate=prices.h1;
+ const preview=zone==='lilac'?null:zone===106?105:zone;
+ const record={zone,slug,preview,name:item.name,floor:item.floor,note,seats,units,place,min,max,rate,prices,billing,tv,numbers,
+   source:'https://res-space.ru/'+slug,photo:zone==='lilac'?'media/lilac.svg':'thumb/'+zone+'.webp',
+   price:money(rate)+' / ч'+(billing==='seat'?' за ПК':billing==='deposit'?' · депозит':'')};
+ catalog[zone]=record;
+ for(const s of Object.values(data.scenes))if(s.zone===zone)byId[s.id]=record;
 }
-const rooms=table.flatMap(([n])=>byId[n].variants.length?byId[n].variants.map(id=>byId[id]):[byId[n]]);
-function find({count,platform,privacy}){
- return rooms.filter(z=>{
+add(73,'millionnaya-solo',1,1,{h1:950,h3:2500,h5:4000,day:3000,night:6000},privateRoom,{numbers:[1,3,5,7]});
+add(72,'millionnaya-duo',2,2,{h1:1700,h3:4500,h5:7400,day:5500,night:10000},privateRoom,{numbers:[2,4]});
+add(75,'millionnaya-trio',3,3,{h1:2500,h3:6450,h5:10500,day:7500,night:12000},privateRoom,{numbers:[9]});
+add(97,'nevskiy-solo',1,1,{h1:1200,h3:3000,h5:5000,day:3500,night:7500},privateRoom,{numbers:[3,4,5,6,7,9]});
+add(93,'nevskiy-duo',2,2,{h1:2300,h3:5800,h5:9000,day:6000,night:12000},privateRoom,{numbers:[1,2,8,10]});
+add(114,'nevskiy-trio',3,3,{h1:3450,h3:8250,h5:12450,day:8100,night:15000},privateRoom,{numbers:[11,12]});
+add(14,'ploschad-vosstania',10,10,hall,'Общий игровой зал',{billing:'seat'});
+add(11,'ploschad-pobedy',10,10,hall,'Общий зал без курения',{billing:'seat'});
+add(9,'toksovo',5,5,{h1:6500,h3:17500,h5:28000,day:19500,night:35000},'Буткемп');
+// The two package blocks disagree for this venue. Do not quote the disputed totals.
+add(98,'admiralteiskaya',5,5,{h1:4500,h3:null,h5:null,day:15000,night:25000},'Буткемп');
+add(85,'rubinshteyna',0,10,{h1:10000},'Приватный лаунж',{billing:'deposit',tv:'QLED 4K · 75″'});
+add(106,'dvortsovaya-ploshhad',10,14,{h1:15000,h3:40000,h5:60000,night:90000},'Приватный зал для игры 5 × 5',{tv:'4K · 75″',min:10});
+for(const [id,path] of [[94,'rozoviy'],[71,'krasniy'],[112,'anichkov'],['lilac','liloviy'],[117,'zeleniy']]){
+ add(id,path+'-most',0,6,bridge,bridgeNote,{tv:id===94?'TV':'4K · 75″'});
+}
+const order=[73,72,75,97,93,114,14,11,9,98,106,85,94,71,112,'lilac',117];
+const rooms=order.map(id=>catalog[id]);
+const samples={72:2,73:3,75:9,76:9,93:1,97:4,102:7,103:8,114:11,115:12};
+function previewFor(z,number){
+ const id=Object.keys(samples).find(k=>byId[k]===z&&samples[k]===number);
+ return id?Number(id):z.preview
+}
+function find({count=0,platform='any',privacy='any',floor=0}={}){
+ const list=rooms.filter(z=>{
+   if(floor&&floor!==z.floor)return false;
    if(privacy==='private'&&z.billing==='seat'||privacy==='open'&&z.billing!=='seat')return false;
-   if(platform==='ps'&&!z.tv||platform==='pc'&&z.seats<count)return false;
-   return z.max>=count
- }).sort((a,b)=>{
-    const score=z=>z.billing==='seat'?(privacy==='open'?0:2):
-      (platform==='pc'?z.seats:z.max)===count?0:z.max-count<=2?1:3;
-    const cost=z=>z.rate*(z.billing==='seat'?count:1);
-    return score(a)-score(b)||cost(a)-cost(b)
- })
+   if(platform==='ps'&&!z.tv||platform==='pc'&&(!z.seats||z.seats<count))return false;
+   return !count||count>=z.min&&count<=z.max
+ });
+ if(count){
+  const rank=z=>z.max===count?0:z.billing==='seat'?2:1;
+  list.sort((a,b)=>rank(a)-rank(b)||a.max-b.max||a.rate-b.rate)
+ }
+ return list
 }
-function message(z,count){
- if(!z)return 'Здравствуйте! Хочу забронировать место в RES SPACE. Подскажите, пожалуйста, какие варианты доступны?';
- const area=z.number?'комнату № '+z.number+' в зоне ':z.billing==='seat'?((count===1?'место':'места')+' в зале '):'зону ';
- const guests=count?' для '+count+(count===1?' гостя':' гостей'):'';
- return 'Здравствуйте! Хочу забронировать '+area+'«'+z.name+'» на '+z.floor+'-м этаже'+guests+'. Подскажите, пожалуйста, свободное время и стоимость.';
+function total(z,choice){
+ const p=z.prices[choice.plan];
+ return p==null?null:p*(z.billing==='seat'?choice.count:1)
 }
-window.resSpaces={byId,find,rooms,money,people,message};
+function roomLabel(z,number){
+ return z.name+(number?' · № '+number:z.numbers.length?' · любая комната':'')
+}
+function tariff(z,k){
+ const [title,sub]=packages[k];
+ return z.billing==='deposit'?'Депозит за 1 час':k==='day'||k==='night'?title+' · '+sub:title+' · '+sub
+}
+function message(z,c){
+ const lines=['Здравствуйте! Хочу оставить заявку на бронирование.'];
+ lines.push(roomLabel(z,c.number).replace('Невский ·','Невский проспект ·').replace('Миллионная ·','Улица Миллионная ·')+' · '+z.floor+' этаж');
+ lines.push(people(c.count)+(z.billing==='seat'?' · '+c.count+' ПК':z.zone===106?' · 10 ПК и PS5 Pro':''));
+ const fixed=['day','night'].includes(c.plan);
+ const when=[c.date?c.date.split('-').reverse().join('.'):null,!fixed&&c.time?c.time+' мск':null].filter(Boolean).join(' ');
+ if(when)lines.push(when);
+ const sum=total(z,c);
+ lines.push(tariff(z,c.plan)+(sum===null?' · уточните стоимость':' · '+money(sum)+(z.billing==='seat'?' за '+c.count+' ПК':'')));
+ if(c.gear?.length)lines.push('Проверьте, пожалуйста, наличие периферии для этой брони — '+c.gear.join(', ')+'.');
+ if(c.parking)lines.push('Подскажите, пожалуйста, условия и наличие мест на парковке.');
+ if(c.note.trim())lines.push('Пожелания — '+c.note.trim());
+ lines.push('Подтвердите, пожалуйста, свободное время и итоговую стоимость.');
+ return lines.join('\n')
+}
+window.resSpaces={byId,catalog,zones,rooms,find,money,people,message,packages,total,roomLabel,tariff,samples,previewFor};
 })();
+
 
 ;
 (function(){
 'use strict';
 const $=id=>document.getElementById(id);
 const {scenes,zones,floors}=window.tour;
+// A photographed example never limits which room the visitor can request.
+const {byId:rooms,catalog:offers,zones:allZones,find:findRooms,money,people,message,packages,total,roomLabel,tariff,samples,previewFor}=window.resSpaces;
+const defaults={count:0,platform:'any',privacy:'any',floor:0};
+const criteria={...defaults};
+const choices=new Map();
+let active,choice,reservationCount=null,returnToResults=false,lastRoomCopy;
+const el=(tag,value,cls)=>{const a=document.createElement(tag);if(value)a.textContent=value;if(cls)a.className=cls;return a};
+const fields={platform:'platform',privacy:'privacy',level:'floor'};
+const setPressed=(b,v)=>b.setAttribute('aria-pressed',String(v));
+const numberList=z=>z.numbers.length?'№ '+z.numbers.join(', '):'';
+const desk=z=>z.billing==='seat';
+const fit=(z,n)=>Math.max(z.min,Math.min(z.max,n));
+const assistant='https://t.me/res_space_assistant?text=';
+
 const startId=floors[0];
 const mobile=matchMedia('(max-width:670px) and (min-height:541px)'),reduced=matchMedia('(prefers-reduced-motion:reduce)');
 const clamp=(v,min,max)=>Math.max(min,Math.min(v,max));
@@ -3543,7 +3965,7 @@ function updateScene(){
  const z=byZone[scene.zone];
  $('floorName').textContent=scene.floor+' этаж';
  const room=rooms[scene.id];
- $('kind').textContent=(z?z.detail:'')+(room?.number?' · № '+room.number:'');
+ $('kind').textContent=scene.id===4?'Игровая периферия':room?.numbers.length>1?'Пример комнаты · '+room.units:room?.numbers.length?'Комната № '+room.numbers[0]+' · '+room.units:(z?z.detail:'');
  $('specs').hidden=!room;$('choose').hidden=!!room;
  $('roomName').textContent=scene.name;
  document.title=scene.name+' · RES SPACE 360°';
@@ -3561,7 +3983,7 @@ function updateScene(){
  targets=links.map(([id,yaw,pitch])=>{
   const booking=id===null;
   const text=booking?scene.booking.name:label(id);
-  const b=button('',booking?()=>showBooking('lilac'):()=>go(id,{step:true}),route?'route':'target');
+  const b=button('',booking?()=>showBooking(offers.lilac):()=>go(id,{step:true}),route?'route':'target');
   b.innerHTML='<i aria-hidden="true"></i><b></b>';
   b.lastElementChild.textContent=text;
   if(booking){
@@ -3735,7 +4157,7 @@ function positionTargets(hover){
    t.x=left?(mobile.matches?33:51):w-(mobile.matches?84:120);
    // Keep the doorway label off the TV and the row of monitors.
    const game=rooms[scene.id], short=h<=540;
-   const row=game&&(short||mobile.matches)?Math.max(short?113:202,h*(short ? .315 : .27)):h*(game?.seats ? .66 : .52);
+   const row=scene.id===4&&w<640?h*.29:game&&(short||mobile.matches)?Math.max(short?113:202,h*(short ? .315 : .27)):h*(game?.seats ? .66 : .52);
    t.y=clamp(row,minY,maxY);t.visible=true;
    t.b.className='target edge'+(left?' left':'');
  }else{
@@ -3762,7 +4184,7 @@ function positionTargets(hover){
 function refresh(){
  if(!scene)return;
  view[0]=angle(view[0]);view[1]=clamp(view[1],-89.8,89.8);view[2]=WIDE_FOV;
- cam=picture.render(view);positionTargets();
+ cam=picture.render(view);positionTargets();placeGear();
 }
 function animate(to,ms=380){
  if(!view)return;
@@ -3886,19 +4308,48 @@ floors.forEach((id,i)=>{
  const t=button((i+1)+' этаж',()=>loadMap(i+1));$('mapTabs').append(t);
 })
 function photo(z,detail=false){
- const b=button('',()=>{if(detail)$('catalog').close();go(zoneStart(z.id))},'shot');
+ const offer=offers[z.id];
+ const b=button('',()=>{
+  if(offer&&!offer.preview)return showBooking(offer);
+  if(detail)$('catalog').close();
+  go(zoneStart(z.id))
+ },'shot');
  b.dataset.n=z.id;b.title=z.name+' · '+z.floor+' этаж';
- const img=document.createElement('img');img.src='thumb/'+z.id+'.webp';img.alt='';img.draggable=false;img.fetchPriority='low';img.decoding='async';
- const name=document.createElement('span');name.textContent=z.name;
- b.append(img,name);
+ const img=el('img');img.src=offer?.photo||'thumb/'+z.id+'.webp';img.alt='';img.draggable=false;img.fetchPriority='low';img.decoding='async';
+ if(offer&&!offer.preview){
+   b.title+=' · Фото и бронирование';
+   b.append(el('span','Фото','photoBadge'))
+ }
+ b.append(img,el('span',z.name));
  if(detail){
-  const note=document.createElement('small');note.textContent=z.floor+' этаж · '+z.detail;
-  b.append(note);current(b,scene?.zone===z.id);
+  const subtitle=offer?.numbers.length?numberList(offer):z.id===11?'10 ПК · без курения':z.detail;
+  b.append(el('small',z.floor+' этаж · '+subtitle));current(b,scene?.zone===z.id);
  }
  return b
 }
+function catalogCard(z,num){
+ const container=el('div',null,'catalogItem'),offer=offers[z.id],preview=photo(z,true);
+ container.append(preview);
+ if(offer){
+  const number=offer.numbers.includes(num)?num:0;
+  const book=button('',()=>showBooking(offer,{number}),'cardReserve');
+  book.append(el('span',number?'№ '+number+' · '+money(offer.rate):offer.price));
+  book.insertAdjacentHTML('beforeend','<svg aria-hidden="true"><use href="#i-date"/></svg>');
+  book.setAttribute('aria-label','Забронировать '+roomLabel(offer,number)+' · '+offer.price);
+  book.title=book.getAttribute('aria-label');container.append(book);
+  if(number)preview.onclick=book.onclick;
+ }else{
+  const help=z.id===2,table=z.id===83;
+  const more=button('',()=>openBox(help?'contacts':'food'),'cardReserve');
+  more.append(el('span',help?'Как нас найти':table?'Запросить столик':'Меню бара'));
+  more.insertAdjacentHTML('beforeend','<svg aria-hidden="true"><use href="#i-'+(help?'map':table?'date':'food')+'"/></svg>');
+  container.append(more)
+ }
+ return container
+}
 const film=$('film');
-for(const z of zones)film.append(photo(z))
+for(const z of allZones)film.append(photo(z))
+
 film.addEventListener('wheel',e=>{
  if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){
   film.scrollLeft+=e.deltaY;e.preventDefault()
@@ -3925,17 +4376,26 @@ $('more').onclick=()=>{
 let filter='Все';
 function norm(s){return s.toLowerCase().replaceAll('ё','е').replace(/[^а-яa-z0-9 ]/gi,' ').trim()}
 function search(){
- const words=norm($('query').value).split(/\s+/).filter(Boolean);
- const selected=zones.filter(z=>{
-  if(filter!=='Все'&&filter!==z.type&&filter!==z.floor+' этаж')return false;
-  const text=norm([z.name,z.type,z.detail,z.floor+' этаж',z.type==='PlayStation'?'пс5 ps5 консоль':'',z.name.includes('Невский')?'проспект':'',z.name.includes('Миллионная')?'улица':'',z.id===2?'ресепшн':''].join(' '));
+ const raw=$('query').value.toLowerCase().replaceAll('ё','е');
+ const floor=raw.match(/(?:^|\s)([123])\s*(?:-й\s*)?этаж|этаж\s*([123])(?:\s|$)/);
+ const term=floor?raw.replace(floor[0],' ').trim():raw.trim();
+ const match=term.match(/(?:№|номер|комнат[ауые]?)\s*(\d{1,2})\b/)||term.match(/(?:^|\s)(\d{1,2})(?:\s*$)/);
+ const num=match?Number(match[1]):0;
+ const words=norm(match?term.replace(match[0],' '):term).split(/\s+/).filter(Boolean);
+ const selected=allZones.filter(z=>{
+  const option=offers[z.id];
+  if(floor&&z.floor!==Number(floor[1]||floor[2]))return false;
+  if(filter!=='Все'&&filter!==z.type&&filter!==z.floor+' этаж'&&!(filter==='PlayStation'&&option?.tv))return false;
+  if(match&&!option?.numbers.includes(num)&&!(num===41&&z.id===85))return false;
+  const text=norm([z.name,z.type,z.detail,z.floor+' этаж',option?.tv?'пс5 ps5 pro консоль playstation':'',option?.note||'',z.name.includes('Невский')?'проспект':'',z.name.includes('Миллионная')?'улица':'',z.id===2?'ресепшн':''].join(' '));
   return words.every(w=>text.includes(w))
- })
- $('cards').replaceChildren(...selected.map(z=>photo(z,true)));
+ });
+ $('cards').replaceChildren(...selected.map(z=>catalogCard(z,num)));
  if(!selected.length){const p=document.createElement('p');p.textContent='Попробуйте другое название или снимите фильтр.';$('cards').append(p)}
  $('cards').scrollTop=0;
  for(const b of $('filters').children)b.setAttribute('aria-pressed',b.textContent===filter)
 }
+
 for(const name of ['Все','1 этаж','2 этаж','3 этаж','Игровые залы','Буткемпы','Приватные','PlayStation']){
  $('filters').append(button(name,()=>{filter=name;search()}))
 }
@@ -3944,15 +4404,16 @@ $('all').onclick=()=>{filter='Все';$('query').value='';openBox('catalog');$('
 $('goStart').onclick=()=>{$('catalog').close();go(startId)}
 const heights=[0,1997,1962,2055];
 let mapFloor=1,mapScale=1;
-function markName(id){if(id===106)return 'Дворцовая площадь · диван';return rooms[id]?.number?rooms[id].title:scenes[id].name}
+function markName(id){if(id===106)return 'Дворцовая площадь · диван';return samples[id]?roomLabel(rooms[id],samples[id]):scenes[id].name}
 function jumpMap(id){$('floorMap').close();go(id)}
 function fitPlan(zoom=1,center=false){
  const box=$('mapView'),width=box.clientWidth;
  const x=(box.scrollLeft+width/2)/Math.max(1,$('paper').offsetWidth);
  const y=(box.scrollTop+box.clientHeight/2)/Math.max(1,$('paper').offsetHeight);
  mapScale=clamp(zoom,1,3.8);
- $('paper').style.width=Math.round(width*mapScale)+'px';
- box.style.height=Math.round(Math.min(width*heights[mapFloor]/4096*mapScale,innerHeight*.465))+'px';
+ const paperWidth=mapScale===1?Math.min(width,Math.floor(innerHeight*.461*4096/heights[mapFloor])):Math.round(width*mapScale);
+ $('paper').style.width=paperWidth+'px';
+ box.style.height=Math.round(Math.min(paperWidth*heights[mapFloor]/4096,innerHeight*.465))+'px';
  const sx=scene?.floor===mapFloor?scene.x/4096:.5,sy=scene?.floor===mapFloor?scene.y/heights[mapFloor]:.5;
  box.scrollLeft=$('paper').offsetWidth*(center?sx:x)-box.clientWidth/2;
  box.scrollTop=$('paper').offsetHeight*(center?sy:y)-box.clientHeight/2;
@@ -3972,9 +4433,28 @@ function loadMap(f){
   b.onfocus=b.onmouseenter=()=>$('mapName').textContent=markName(n.id);
   $('marks').append(b)
  }
- $('mapRooms').replaceChildren(...zones.filter(z=>z.floor===f).map(z=>{
-  const b=button(z.name,()=>jumpMap(zoneStart(z.id)));b.setAttribute('aria-pressed',z.id===scene?.zone);return b
+ // White dots remain camera positions. Only verified room positions get map labels.
+ if(f===1)$('marks').append(el('span','9','mapNine'));
+ if(f===3){
+  const lilac=button('',()=>showBooking(offers.lilac),'mark lilacPin');
+  lilac.innerHTML='<svg aria-hidden="true"><use href="#i-date"/></svg>';
+  lilac.style.top='14.55%';lilac.style.left='70.6%';
+  lilac.title='Лиловый мост · Забронировать';
+  lilac.setAttribute('aria-label',lilac.title);
+  lilac.onfocus=lilac.onmouseenter=()=>$('mapName').textContent=lilac.title;
+  $('marks').append(lilac)
+ }
+ $('mapRooms').replaceChildren(...allZones.filter(z=>z.floor===f&&(offers[z.id]||z.id===83)).map(z=>{
+  const r=offers[z.id];
+  const b=button(z.id===83?'Столик в лаунже':z.name+(r?.numbers.length?' · '+numberList(r):''),()=>{
+   if(r)return showBooking(r);
+   openBox('food')
+  });
+  b.setAttribute('aria-pressed',z.id===scene?.zone);
+  if(r)b.setAttribute('aria-label','Забронировать '+b.textContent);
+  return b
  }))
+
  $('mapRooms').scrollTop=0;
  fitPlan(Math.max(1,Math.min(3.2,850/$('mapView').clientWidth)),true)
 }
@@ -4015,122 +4495,390 @@ function shadeControls(){
  ctx.putImageData(img,0,0);
  mask.style.backgroundImage='url('+c.toDataURL()+')';
 }
-// The same catalogue drives the finder, room details and booking draft.
-const {byId:rooms,find:findRooms,money,people,message}=window.resSpaces;
-const criteria={count:2,platform:'pc',privacy:'private'};
-let reservationCount=null;
-const el=(tag,value,cls)=>{const a=document.createElement(tag);if(value)a.textContent=value;if(cls)a.className=cls;return a};
-function openFinder(){
- openBox('finder');updateMatches()
-}
-function enterMatch(z){
- $('finder').close();
- go(zoneStart(z.id),{party:criteria.count})
+$('tableLink').href=assistant+encodeURIComponent('Здравствуйте! Хочу забронировать столик в лаунже RES SPACE на втором этаже. Подскажите, пожалуйста, свободное время и условия.');
+function openFinder(floor=0,all=false,heading='Подобрать комнату'){
+ if(all)Object.assign(criteria,defaults,{floor});
+ $('finderTitle').textContent=heading;openBox('finder');updateMatches()
 }
 function updateMatches(){
  const {count,platform,privacy}=criteria;
- $('party').textContent=count;
- $('fewer').disabled=count<=1;$('extra').disabled=count>=14;
- for(const field of ['platform','privacy']){
-  for(const b of $(field).children)b.setAttribute('aria-pressed',String(criteria[field]===b.dataset.value))
+ $('party').textContent=count?people(count):'Любое';
+ $('fewer').disabled=!count;$('extra').disabled=count>=14;
+ for(const [id,key] of Object.entries(fields)){
+  for(const b of $(id).children)setPressed(b,String(criteria[key])===b.dataset.value)
  }
  const list=findRooms(criteria),h=$('matches'),n=list.length;
- $('matchTitle').textContent=n?(n===1?'Подходит 1 вариант':n<5?'Подходят '+n+' варианта':'Подходят '+n+' вариантов'):'Нет точных совпадений';
+ const units=list.reduce((s,z)=>s+Math.max(1,z.numbers.length),0);
+ const plural=(x,one,few,many)=>x%10===1&&x%100!==11?one:x%10>=2&&x%10<=4&&!(x%100>=12&&x%100<=14)?few:many;
+ $('matchTitle').textContent=n?(units===n?'':units+' '+plural(units,'вариант','варианта','вариантов')+' · ')+n+' '+plural(n,'зона','зоны','зон'):'Нет точных совпадений';
  h.replaceChildren();h.hidden=!n;$('noMatch').hidden=!!n;
  if(!n){
-  $('reason').textContent=count>10?'В зале «Дворцовая площадь» есть 10 ПК и PS5 Pro. Для большей компании можно совместить оба формата.':
-   platform==='ps'&&privacy==='open'?'Залы общего доступа оборудованы ПК. Для PlayStation выберите отдельную комнату.':'Измените формат или количество гостей.';
-  $('nearMatch').textContent=count>10?'Показать смешанный формат':'Показать подходящие комнаты';
+  $('reason').textContent=count>10?'В «Дворцовой площади» можно совместить 10 ПК и PS5 Pro. Для большей компании уточните условия у ассистента.':
+   platform==='ps'&&privacy==='open'?'В общих залах есть только ПК. Для PS5 Pro выберите отдельную комнату.':'Попробуйте другой этаж, платформу или число гостей.';
+  $('nearMatch').textContent=count?'Все варианты для вашей компании':'Показать все зоны';
   return
  }
  for(const z of list){
-  const b=button('',()=>enterMatch(z),'match');
-  const pic=el('img');pic.alt='';pic.src='thumb/'+z.zone+'.webp';pic.loading='lazy';
+  const b=button('',()=>showBooking(z,{count}),'match');
+  const pic=el('img');pic.alt='';pic.src=z.photo;pic.loading='lazy';
   const about=el('span',null,'matchData');
-  const cost=z.billing==='seat'?money(count*z.rate)+' / ч за '+count+' ПК':z.price;
-  const note=z.floor+' этаж · '+(z.tv?z.units+' · '+z.place:z.billing==='seat'?(z.zone===11?'Зал без курения':'Общий зал'):z.units);
-  about.append(el('strong',z.title),el('small',note),el('span',cost,'matchRate'));
-  b.append(pic,about,el('span','Смотреть','matchAction'));
-  b.setAttribute('aria-label','Осмотреть '+z.title+', '+note+', '+cost);h.append(b)
+  const cost=desk(z)&&count?money(count*z.rate)+' / ч за '+count+' ПК':z.price;
+  const note=z.floor+' этаж · '+(z.numbers.length?numberList(z):z.zone===106?'10 ПК + PS5 Pro · '+z.place:
+      desk(z)?z.note+' · 10 ПК':z.tv?'PS5 Pro · '+z.place:'Буткемп · 5 ПК');
+  about.append(el('strong',z.name),el('small',note),el('span',cost,'matchRate'));
+  b.append(pic,about,el('span','Выбрать','matchAction'));
+  b.setAttribute('aria-label','Выбрать '+z.name+', '+note+', '+cost);h.append(b)
  }
  h.scrollTop=0
 }
-$('fewer').onclick=()=>{criteria.count=Math.max(1,criteria.count-1);updateMatches()};
+$('fewer').onclick=()=>{criteria.count=Math.max(0,criteria.count-1);updateMatches()};
 $('extra').onclick=()=>{criteria.count=Math.min(14,criteria.count+1);updateMatches()};
-for(const field of ['platform','privacy'])for(const b of $(field).children){
- b.onclick=()=>{criteria[field]=b.dataset.value;updateMatches()}
+for(const [id,key] of Object.entries(fields))for(const b of $(id).children){
+ b.onclick=()=>{criteria[key]=key==='floor'?+b.dataset.value:b.dataset.value;updateMatches()}
 }
-$('clearPick').onclick=()=>{Object.assign(criteria,{count:2,platform:'pc',privacy:'private'});updateMatches()};
-$('nearMatch').onclick=()=>{
- criteria.privacy='any';if(criteria.count>10)criteria.platform='any';updateMatches()
+$('clearPick').onclick=()=>{Object.assign(criteria,defaults);updateMatches()};
+$('nearMatch').onclick=()=>{const {count}=criteria;Object.assign(criteria,defaults,{count});updateMatches()};
+for(const id of ['choose','catalogPick'])$(id).onclick=()=>openFinder();
+$('contactPick').onclick=()=>openFinder(0,true);
+$('bookPick').onclick=()=>{
+ if(!returnToResults)return openFinder(0,true);
+ const previous=$('matches').scrollTop;
+ openFinder();$('matches').scrollTop=previous;
 };
-for(const id of ['choose','catalogPick','bookPick','changeRoom'])$(id).onclick=openFinder;
-function showSpecs(){
- const z=rooms[scene?.id];if(!z)return;
- $('eqPhoto').src='thumb/'+z.zone+'.webp';
- $('eqMeta').textContent=z.floor+' этаж · '+z.note;
- $('eqName').textContent=z.name+(z.number?' · № '+z.number:'');
- $('eqCount').textContent=z.place;
- $('eqCostHead').textContent=z.billing==='seat'?'За один ПК':z.billing==='deposit'?'Депозит':'За комнату';
- $('eqCost').textContent=money(z.rate)+' / ч';
- $('rates').href=z.source;
+$('visitInfo').onclick=$('foodInfo').onclick=()=>openBox('contacts');
+$('loungeBook').onclick=()=>openBox('food');
+
+function drawSpecs(z,expanded){
  const dl=$('eqList');dl.replaceChildren();
  function row(term,value){const r=el('div');r.append(el('dt',term),el('dd',value));dl.append(r)}
  if(z.seats){
-  row('Игровые места',z.seats+' ПК');
   row('Процессор','AMD Ryzen 7 7800X3D');
   row('Видеокарта','GeForce RTX 5080 Ventus 3X OC');
   row('Память','32 ГБ DDR5 · 6000 МГц');
   row('Монитор','Acer XV25Q · 24,5″ · 390 Гц\nили XV272U · 27″ · 300 Гц');
   row('Клавиатура','Dark Project KD87A');
   row('Мышь','LAMZU MAYA X · 8K');
-  row('Наушники','Logitech G Pro X')
+  row('Наушники','Logitech G Pro X');
+  row('Кресло','BRAVE');
+  if(z.zone===98)row('Дополнительно','Экраны для разбора матчей');
+  row('Игры на ПК','Counter-Strike 2, Dota 2, Valorant')
  }
  if(z.tv){
   row('Консоль','PlayStation 5 Pro');
   if(z.tv!=='TV')row('Телевизор',z.tv);
-  row('Зона отдыха','Диван и столик')
+  row('Зона отдыха','Диван и столик');
+  row('Игры на PS5','Tekken 8, It Takes Two, Overcooked! 2')
  }
- const layouts=$('layouts');layouts.replaceChildren();layouts.hidden=z.variants.length<2;
- if(z.variants.length>1)for(const id of z.variants){
-  const b=button('Комната № '+rooms[id].number,()=>{
-   if(id!==scene.id){$('equipment').close();go(id,{party:reservationCount})}
-  });
-  b.setAttribute('aria-pressed',id===scene.id);layouts.appendChild(b)
- }
- openBox('equipment')
+ $('eqExtra').textContent=z.seats?'Ассистент поможет установить игру и бесплатно подобрать периферию из каталога. Укажите пожелания в заявке.':'В комнату можно заказать еду и напитки из лаунжа.';
+ $('rates').href=z.source;
+ $('equipment').open=expanded;
 }
-$('specs').onclick=$('bookDetails').onclick=showSpecs;
-function showBooking(intent){
- const special=intent==='lilac'&&scene?.booking;
- const z=special?{name:special.name,title:special.name,floor:scene.floor}:rooms[scene?.id];
- $('bookDetails').hidden=!!special;
- $('reservation').hidden=!z;$('bookPick').hidden=!!z;
- if(z){
-   $('reserveTitle').textContent=z.title;
-   const cnt=special?null:reservationCount;
-   const price=z.billing==='seat'&&cnt?money(z.rate*cnt)+' / ч за '+cnt+' ПК':z.price;
-   $('reserveDesc').textContent=special?'3 этаж · '+special.caption:z.floor+' этаж · '+(cnt?people(cnt):z.units)+' · '+price
- }
- const msg=message(z,special?null:reservationCount);
- $('messenger').href='https://t.me/res_space_assistant?text='+encodeURIComponent(msg);
- $('bookIntro').textContent='Отправьте заявку в Telegram или позвоните. Администратор подтвердит время и стоимость.';
- $('copyBooking').hidden=!z;
- $('copyBooking').lastChild.textContent='Скопировать текст заявки';
- $('copyBooking').onclick=async()=>{
-  try{
-   await navigator.clipboard.writeText(msg);
-   $('copyBooking').lastChild.textContent='Заявка скопирована'
-  }catch{
-   const t=el('textarea');t.value=msg;t.className='fallbackCopy';t.readOnly=true;
-   $('reservation').querySelector('textarea')?.remove();$('reservation').append(t);
-   t.focus();t.select()
+function makeOptions(z){
+ const layouts=$('layouts');layouts.replaceChildren();
+ $('roomLine').hidden=!z.numbers.length;layouts.dataset.size=z.numbers.length;
+ if(z.numbers.length){
+  for(const n of z.numbers.length>1?[0,...z.numbers]:z.numbers){
+   const b=button(n?'№ '+n:'Любая',()=>{choice.number=n;refreshOrder()});
+   b.dataset.number=n;layouts.append(b)
   }
- };
- $('reservation').querySelector('textarea')?.remove();
- openBox('booking')
+ }
+ const rates=$('rateOptions');rates.replaceChildren();
+ $('rateHeader').textContent=desk(z)?'Тариф за один ПК':z.billing==='deposit'?'Почасовой депозит':'Тариф за комнату';
+ for(const [k,p] of Object.entries(z.prices)){
+  const [title,sub]=packages[k];
+  const b=button('',()=>{choice.plan=k;refreshOrder()});
+  const fixed=k==='day'||k==='night';
+  b.dataset.plan=k;b.classList.toggle('period',fixed);
+  b.append(el('span',fixed?sub:title),el('strong',p===null?'Уточнить':money(p)));
+  b.title=tariff(z,k);b.setAttribute('aria-label',b.title+' · '+(p===null?'уточнить цену':money(p)));
+  rates.append(b)
+ }
 }
-$('reserve').onclick=$('book').onclick=showBooking;
+function localNow(){
+ const d=new Date(Date.now()+10800000).toISOString();
+ return [d.slice(0,10),d.slice(11,16)]
+}
+function checkVisit(c){
+ const [today,clock]=localNow();
+ const t=c.plan==='day'?'12:00':c.plan==='night'?'22:00':c.time;
+ if(c.date&&(c.date<today||c.date===today&&t&&t<clock))return 'Выберите дату и время в будущем по Москве.';
+ if(!t)return '';
+ const [h,m]=t.split(':').map(Number);
+ const minutes=h*60+m;
+ if(h>=6&&h<12)return 'Резиденция работает с 12:00 до 06:00. Измените время начала.';
+ if(minutes+packages[c.plan][2]*60>(h<6?6:30)*60)return 'Пакет заканчивается после закрытия в 06:00. Выберите более раннее время или другой тариф.';
+ return ''
+}
+function refreshOrder(){
+ const z=active,c=choice;
+ updateBookingGear(z,c);
+ for(const b of $('layouts').children)setPressed(b,+b.dataset.number===c.number);
+ for(const b of $('rateOptions').children)setPressed(b,b.dataset.plan===c.plan);
+ $('guestMinus').disabled=c.count<=z.min;$('guestPlus').disabled=c.count>=z.max;
+ $('guestCount').textContent=people(c.count);
+ $('countLabel').textContent=desk(z)?'Гости и ПК':'Гости';
+ $('guestMinus').parentElement.parentElement.hidden=z.max===1;
+ const fixed=c.plan==='day'||c.plan==='night';
+ $('timeLabel').hidden=fixed;
+ $('fixedTime').hidden=!fixed;$('fixedTime').textContent=fixed?packages[c.plan][1]+' мск':'';
+ const value=total(z,c);
+ $('priceNote').hidden=value!==null;
+ $('priceNote').textContent=value===null?'Цену этого пакета уточнит администратор.':'';
+ $('sumName').textContent=roomLabel(z,c.number);
+ $('sumInfo').textContent=(desk(z)?c.count+' ПК':people(c.count))+' · '+tariff(z,c.plan);
+ $('sumCost').textContent=value===null?'По запросу':money(value);
+ $('linkFeedback').hidden=true;
+ $('draft').hidden=true;$('draft').value='';
+ $('copyBooking').lastChild.textContent='Скопировать текст заявки';
+ const error=checkVisit(c)||($('dateWanted').validity.badInput||(!fixed&&$('timeWanted').validity.badInput)?'Проверьте выбранные дату и время.':'');
+ $('invalidVisit').textContent=error;$('invalidVisit').hidden=!error;
+ $('copyBooking').disabled=!!error;
+ const link=$('messenger');
+ if(error){link.removeAttribute('href');link.setAttribute('aria-disabled','true')}
+ else{link.href=assistant+encodeURIComponent(message(z,c));link.removeAttribute('aria-disabled')}
+}
+function showBooking(z,options={}){
+ if(!z)return openFinder(0,true,'Бронирование');
+ active=z;
+ returnToResults=$('finder').open;
+ $('bookPick').lastChild.textContent=returnToResults?'К подбору':'Все варианты';
+ const previous=choices.get(z.zone);
+ choice=previous||{number:z.numbers.length===1?z.numbers[0]:0,count:z.numbers.length?z.max:z.min,plan:'h1',date:'',time:'',note:'',parking:false};
+ if(options.count)choice.count=fit(z,options.count);
+ $('copyRoom').hidden=location.protocol==='file:';$('linkFeedback').hidden=true;
+ if(options.number&&z.numbers.includes(options.number))choice.number=options.number;
+ choices.set(z.zone,choice);
+ $('reserveTitle').textContent=z.name;
+ $('eqPhoto').src=z.photo;
+ $('eqMeta').textContent=z.floor+' этаж · '+(z.numbers.length?'Приватная комната':z.tv&&z.zone!==106&&z.zone!==85?'Комната с PS5 Pro':z.note);
+ $('reserveDesc').textContent=z.units+' · '+z.place;
+ $('sampleText').textContent=z.numbers.length>1?'Панорама показывает пример комнаты этого типа. Интерьер выбранного номера может отличаться.':
+  !z.preview?'В комнате можно настроить свет и звук. Доступно фото без панорамы.':
+  z.zone===106?'Для игры на ПК есть 10 мест. Остальные гости могут играть на PS5 Pro.':
+  z.zone===85?'За каждый час вносится депозит. Условия уточнит ассистент.':
+  desk(z)?'Одно игровое место на каждого гостя.':'';
+ $('sampleText').hidden=!$('sampleText').textContent;
+ $('seeRoom').hidden=!z.preview;
+ $('seeRoom').querySelector('span').textContent=z.numbers.length>1?'Пример 360°':'Осмотреть 360°';
+ $('justPhoto').hidden=!!z.preview;
+ $('dateWanted').min=localNow()[0];$('dateWanted').value=choice.date;
+ $('timeWanted').value=choice.time;$('wantParking').checked=choice.parking;
+ $('bookNote').value=choice.note;$('visit').open=!!(choice.date||choice.time||choice.parking||choice.note);
+ drawSpecs(z,!!options.specs);makeOptions(z);refreshOrder();openBox('booking');
+}
+$('guestMinus').onclick=()=>{choice.count=fit(active,choice.count-1);refreshOrder()};
+$('guestPlus').onclick=()=>{choice.count=fit(active,choice.count+1);refreshOrder()};
+for(const [id,key] of Object.entries({dateWanted:'date',timeWanted:'time',wantParking:'parking',bookNote:'note'})){
+ $(id).oninput=()=>{choice[key]=key==='parking'?$(id).checked:$(id).value;refreshOrder()}
+}
+$('seeRoom').onclick=()=>{
+ const id=previewFor(active,choice.number);
+ if(!id)return;
+ $('booking').close();go(id,{party:choice.count})
+};
+$('copyBooking').onclick=async()=>{
+ if(checkVisit(choice)){refreshOrder();return}
+ const msg=message(active,choice);
+ try{
+  await navigator.clipboard.writeText(msg);
+  $('copyBooking').lastChild.textContent='Заявка скопирована'
+ }catch{
+  const t=$('draft');t.hidden=false;t.value=msg;t.focus();t.select()
+ }
+};
+$('messenger').onclick=e=>{if(checkVisit(choice)){e.preventDefault();refreshOrder()}};
+$('specs').onclick=()=>showBooking(rooms[scene?.id],{specs:true});
+$('book').onclick=()=>{
+ if([81,82,83].includes(scene?.id))return openBox('food');
+ showBooking(rooms[scene?.id])
+};
+$('foodPick').onclick=()=>openFinder(0,true);
+// Room links intentionally carry no date, guest count, parking preferences or private notes.
+function cardURL(z,number){
+ const url=new URL(location.href);url.search='';url.searchParams.set('booking',z.slug);
+ if(number)url.searchParams.set('room',number);
+ url.hash=roomLink(previewFor(z,number)||118);
+ return url.href
+}
+$('copyRoom').onclick=async()=>{
+ const url=cardURL(active,choice.number),feedback=$('linkFeedback');
+ clearTimeout(lastRoomCopy);
+ try{
+  await navigator.clipboard.writeText(url);
+  feedback.textContent='Ссылка на комнату скопирована';feedback.hidden=false;
+  lastRoomCopy=setTimeout(()=>feedback.hidden=true,2300)
+ }catch{
+  const input=el('input');input.readOnly=true;input.value=url;input.setAttribute('aria-label','Ссылка на комнату');
+  feedback.replaceChildren(input);feedback.hidden=false;input.focus();input.select()
+ }
+};
+function requestedRoom(){
+ const url=new URL(location.href);
+ if(!url.searchParams.has('booking'))return null;
+ const z=window.resSpaces.rooms.find(r=>r.slug===url.searchParams.get('booking'));
+ const number=Number(url.searchParams.get('room'));
+ url.searchParams.delete('booking');url.searchParams.delete('room');
+ try{history.replaceState(history.state,'',url.href)}catch{}
+ return z?{z,number:z.numbers.includes(number)?number:0}:null
+}
+
+
+// RES SPACE · https://res-space.ru/ · каталог, 28.12.2026
+// The image ID remains stable when items are sorted or filtered.
+const gearGroups=['Мыши','Клавиатуры','Наушники','Коврики','Геймпады'];
+const gearItems=[
+ [1,0,'G PRO X2 SUPERSTRIKE','Беспроводная флагманская модель с сенсором HERO 2. Лёгкий корпус и низкая задержка.'],
+ [2,0,'G PRO X2 SUPERLIGHT 2C','Облегчённая PRO X2. Обновлённый сенсор и оптические переключатели.'],
+ [3,0,'G PRO X2 SUPERLIGHT 2','Киберспортивная модель весом 60 г.'],
+ [4,0,'WLMOUSE Sword X','Сенсор PAW3395. Симметричная форма и лёгкий каркас из магния.'],
+ [5,0,'ASUS ROG Harpe Ace Aim Lab Edition','54 г · ROG AimPoint 36K. Модель создана совместно с Aim Lab.'],
+ [6,0,'Razer Viper V3 Pro (Black)','55 г · Focus Pro 35K. Беспроводная симметричная модель в чёрном цвете. Оптические переключатели Gen-3.'],
+ [7,0,'Razer Viper V3 Pro CS2 Dragon Lore','55 г · Focus Pro 35K. Спецверсия CS2 с рисунком Dragon Lore на корпусе.'],
+ [8,0,'WLMOUSE Beast X Mini Pro','34 г · PAW3950HS · до 8 000 Гц. Беспроводная модель из магниевого сплава. Для когтевого хвата и игры кончиками пальцев (claw и fingertip).'],
+ [9,0,'WLMOUSE Beast X Max','42 г · PixArt PAW3950HS · до 30 000 DPI и 8 000 Гц. Флагман без провода, корпус из магниевого сплава. Для средней и крупной ладони, хвата palm или claw.'],
+ [10,0,'G PRO X SUPERLIGHT 2 DEX','60 г · HERO 2 · до 44 000 DPI и 8 000 Гц. Асимметричная форма под правую руку. До 95 часов без подзарядки.'],
+ [11,0,'LAMZU Maya Champion Edition','45 г · PixArt PAW3950 · до 30 000 DPI и 8 000 Гц. Беспроводная модель с симметричным корпусом.'],
+ [12,1,'Keychron Q3 HE','Механика 75% в алюминиевом корпусе. Магнитные переключатели Hall Effect с горячей заменой (Hot-swap).'],
+ [13,1,'Logitech G Pro','Компактный формат TKL без цифрового блока. Переключатели GX и подсветка LIGHTSYNC.'],
+ [14,1,'Corsair K70 MAX Magnetic Switch','104 клавиши · проводная, полноразмерная. Магнитные MGX V2 с ходом до срабатывания от 0,4 мм. Открытый алюминиевый корпус, медиаклавиши и колесо прокрутки.'],
+ [15,1,'ARDOR GAMING Patron 75','83 клавиши. Усиленная изоляция корпуса приглушает звук нажатий.'],
+ [16,1,'ARDOR GAMING Viper','75% · 82 клавиши · проводная. У магнитных Gateron регулируется точка срабатывания. Крепление Gasket Mount гасит вибрации, три слоя шумоизоляции смягчают звук.'],
+ [17,2,'Logitech G PRO X 2','Игровая гарнитура с излучателями 50 мм. Микрофон с Blue VO!CE и пространственный звук DTS Headphone:X 2.0.'],
+ [18,2,'HyperX Cloud III S WL','Беспроводная гарнитура с излучателями 53 мм и звуком DTS:X. До 120 часов на одном заряде.'],
+ [19,3,'DARKNESS by StRoGo','49 × 42 см · ткань. Умеренная скорость и слегка шероховатая поверхность для контроля мыши. Липкая основа.'],
+ [20,3,'SteelSeries QcK','32 × 27 см · микроволокно. Баланс скорости и контроля при любом DPI. Резиновая подложка удерживает коврик на столе.'],
+ [21,3,'Дарк Проджект MD5 Neon','500 × 500 мм · Speed. Гладкое полиуретановое покрытие для быстрых и точных движений. Принт в стиле киберпанк, резиновая основа и прошитый край.'],
+ [22,3,'Дарк Проджект MD4 Control Violet (L)','49 × 42 см · Control. Мелкое плетение полиэстера создаёт лёгкое трение для точного контроля. Японский PORON с клейкой сеткой, края прошиты.'],
+ [23,3,'ESPTiger Lei Ling (L)','480 × 400 мм · Shan Hai. Скоростная ткань даёт плавное скольжение. Основа из японского пористого материала PORON.'],
+ [24,3,'ESPTiger Lei Ling (L) розовый','480 × 400 мм · Shan Hai · Speed. Гладкая розовая ткань для быстрого скольжения. Основа из японского PORON, края прошиты.'],
+ [25,3,'Дарк Проджект MD4 Equilibrium Blue (L)','49 × 42 см · баланс скорости и контроля. Гладкое шёлковое покрытие, японский PORON с клейкой сеткой и прошитая кромка.'],
+ [26,3,'ESPTiger Shan Hai Feng Ling (L)','480 × 400 × 4 мм · Control. Ткань на японском PORON. Очень медленное, вязкое скольжение (muddy) помогает контролировать движения. По отзывам, похож на Zowie GSR.'],
+ [27,3,'ESPTiger Tang Dao Black (L) чёрный','480 × 400 × 4 мм · Shan Hai · Control. Ткань на японском PORON. Скорость скольжения 2 из 7 для стабильного прицеливания.'],
+ [28,3,'Cover Me Pink','49 × 42 см · лимитированная P1NK Edition. Микроплетение полиэстера сочетает скорость с контролем. Нескользящая полиуретановая основа PORON.'],
+ [29,3,'Cover Me HEAVY','49 × 42 см · толщина 6 мм. Полиэстер с микроплетением. Баланс скорости и контроля, умеренное скольжение без ощущения вязкости.'],
+ [30,3,'Artisan Ninja FX Zero','Популярная у профессиональных игроков в CS2 и Valorant модель. Баланс с акцентом на контроль. Мышь плавно скользит и быстро останавливается на цели.'],
+ [31,4,'Flydigi APEX 5','Флагманская модель. Адаптивные триггеры, сменные стики и лепестки с настройкой под игрока.'],
+ [32,4,'DualSense','280 г · PlayStation 5. Беспроводной контроллер с тактильной отдачей и адаптивными триггерами. Встроены микрофон и динамик.']
+].map(([id,group,name,info])=>({id,group,name,info}));
+
+// The selection is shared by the showcase and booking within this visit.
+const selectedGear=new Set();
+let gearGroup=0,reviewGear=false,gearFromOrder=false;
+function gearNames(z){
+ return gearItems.filter(d=>selectedGear.has(d.id)&&(!z||z.seats>0||d.id===32)).map(d=>d.name)
+}
+function updateBookingGear(z,c){
+ c.gear=gearNames(z);
+ $('orderGearLabel').textContent=c.gear.length?'Периферия · '+c.gear.length:z.seats?'Добавить периферию':'Добавить DualSense';
+ $('orderGearText').textContent=c.gear.join('  ·  ');
+ $('orderGearText').hidden=!c.gear.length;
+ $('gearPlayNote').hidden=selectedGear.size===c.gear.length;
+ symbol($('orderGear'),z.seats?'mouse':'pad');
+}
+function placeGear(){
+ const b=$('gearOpen');
+ if(scene.id!==4){b.hidden=true;return}
+ const {w,h}=cam,pt=cam.project(w<640?0:-13,-10);
+ if(pt.depth<=0||pt.x<0||pt.x>w||pt.y<0||pt.y>h){b.hidden=true;return}
+ const footer=document.querySelector('footer').getBoundingClientRect();
+ const upper=$('definition').getBoundingClientRect().bottom+29;
+ const bottom=footer.top-29;
+ const short=w<304||h<320;
+ let compact=short||pt.x<114||pt.x>w-(w<460?157:190);
+ const right=w-parseFloat(getComputedStyle($('tools')).right)-$('tools').offsetWidth;
+ if(pt.x>right-27||pt.x<28||pt.y<upper-30||pt.y>bottom+30){b.hidden=true;return}
+ const y=clamp(pt.y,Math.min(upper,bottom),bottom);
+ if(targets.some(t=>t.visible&&Math.abs(t.y-y)<50&&Math.abs(t.x-pt.x)<147))compact=true;
+ if(targets.some(t=>t.visible&&Math.hypot(t.x-pt.x,t.y-y)<51)){b.hidden=true;return}
+ b.classList.toggle('iconOnly',compact);
+ b.hidden=false;b.style.transform='translate3d('+pt.x+'px,'+y+'px,0) translate(-50%,-50%)';
+}
+const gearFold=s=>s.toLowerCase().replace(/ё/g,'е').replace(/с/g,'c').replace(/х/g,'x').replace(/[^a-zа-я0-9]+/g,'');
+function syncGear(){
+ if(gearFromOrder&&$('booking').open)refreshOrder();
+ const count=selectedGear.size;
+ $('gearQty').textContent=String(count);
+ $('gearClear').hidden=!count;
+ setPressed($('gearBasket'),reviewGear);
+ $('gearBasket').disabled=!count&&!reviewGear;
+ $('gearBasket').title=reviewGear?'Вернуться к каталогу':'Показать выбранное';
+ const msg=count?'Здравствуйте! Подскажите, пожалуйста, можно ли зарезервировать эти устройства на время визита?\n• '+gearNames().join('\n• '):'Здравствуйте! Помогите, пожалуйста, подобрать и зарезервировать периферию для игры.';
+ $('gearAsk').href=assistant+encodeURIComponent(msg);
+ for(const b of $('gearList').querySelectorAll('[data-gear]')){
+  const on=selectedGear.has(+b.dataset.gear);
+  setPressed(b,on);
+  symbol(b,on?'tick':'plus');
+  b.querySelector('.gearState').textContent=on?'В наборе':'Выбрать';
+ }
+}
+function switchGear(i){
+ reviewGear=false;gearGroup=i;$('gearSearch').value='';
+ drawGear();
+ const b=$('gearNav').children[i];
+ if(b&&$('gear').open)b.scrollIntoView({block:'nearest',inline:'nearest'});
+}
+function drawGear(){
+ const list=$('gearList'),raw=$('gearSearch').value,query=gearFold(raw),parts=raw.split(/\s+/).map(gearFold).filter(Boolean);
+ const visible=gearItems.filter(d=>{
+  if(reviewGear)return selectedGear.has(d.id);
+  if(!query)return d.group===gearGroup;
+  const words=gearFold([d.name,d.info,gearGroups[d.group],d.name.includes('Дарк Проджект')?'dark project':'',d.name.startsWith('G PRO')?'logitech':''].join(' '));
+  return parts.every(word=>words.includes(word))
+ });
+ for(const b of $('gearNav').children)setPressed(b,!reviewGear&&!query&&+b.dataset.group===gearGroup);
+ list.setAttribute('aria-label',(reviewGear?'Мой набор':query?'Результаты поиска':gearGroups[gearGroup])+' · '+visible.length);
+ list.replaceChildren();
+ if(reviewGear||query){
+  const summary=el('div','','gearResults');
+  summary.append(el('strong',reviewGear?'Мой набор · '+visible.length:'Найдено моделей — '+visible.length),button('К каталогу',()=>switchGear(gearGroup)));
+  list.append(summary)
+ }
+ if(!visible.length)list.append(el('p',reviewGear?'Выберите устройства в каталоге.':'Ничего не найдено. Попробуйте название бренда или модели.','gearEmpty'));
+ for(const d of visible){
+  const card=button('',()=>{
+   if(selectedGear.has(d.id))selectedGear.delete(d.id);else selectedGear.add(d.id);
+   if(reviewGear){
+    const y=list.scrollTop,idx=[...list.querySelectorAll('[data-gear]')].indexOf(card);
+    drawGear();list.scrollTop=y;
+    const rest=list.querySelectorAll('[data-gear]');
+    (rest[Math.min(idx,rest.length-1)]||list.querySelector('button')).focus({preventScroll:true})
+   }else syncGear()
+  },'gearCard');
+  card.dataset.gear=d.id;card.dataset.group=d.group;
+  card.setAttribute('aria-label',d.name);card.setAttribute('aria-describedby','infoGear'+d.id);
+  const photo=el('span','','gearPhoto'),img=new Image();
+  img.alt='';img.loading='lazy';img.draggable=false;img.src='media/gear/'+d.id+'.png';photo.append(img);
+  const name=el('strong',d.name),desc=el('span',d.info,'gearInfo');desc.id='infoGear'+d.id;
+  const toggle=el('span','','gearToggle');
+  toggle.innerHTML='<svg aria-hidden="true"><use href="#i-plus"/></svg><span class="gearState"></span>';
+  card.append(photo,name,desc,toggle);list.append(card)
+ }
+ list.scrollTop=0;syncGear()
+}
+for(const [i,name] of gearGroups.entries()){
+ const b=button(name,()=>switchGear(i));
+ b.dataset.group=i;b.setAttribute('aria-label',name);
+ b.append(el('small',String(gearItems.filter(d=>d.group===i).length)));$('gearNav').append(b)
+}
+function openGear(order=false){
+ gearFromOrder=order;
+ const ps=order&&!active.seats;
+ $('gearTip').textContent=ps?'Для комнаты с PS5 Pro в заявку попадёт только DualSense. Остальные устройства останутся в наборе.':order?'Выбранные устройства появятся в заявке. Наличие подтвердит ассистент.':'Выберите устройства для игры. Ассистент подтвердит их наличие на время визита.';
+ $('gearReturn').hidden=!order;$('gearAsk').hidden=order;$('gearToRooms').hidden=order;
+ if(order){$('gear').showModal();$('gear').querySelector('.close').focus({preventScroll:true})}
+ else openBox('gear');
+ $('gear').scrollTop=0;$('gearNav').scrollLeft=0;
+ switchGear(ps?4:0)
+}
+$('gearOpen').onclick=()=>openGear();
+$('orderGear').onclick=()=>openGear(true);
+$('gear').addEventListener('close',()=>{if(!$('gear').open)gearFromOrder=false});
+$('gearReturn').onclick=()=>$('gear').close();
+$('gearToRooms').onclick=()=>openFinder(0,true);
+$('gearSearch').oninput=()=>{reviewGear=false;drawGear()};
+$('gearBasket').onclick=()=>{reviewGear=!reviewGear;$('gearSearch').value='';drawGear()};
+$('gearClear').onclick=()=>{selectedGear.clear();if(reviewGear)switchGear(gearGroup);else syncGear()};
+$('toShowcase').onclick=()=>{$('catalog').close();go(4)};
 
 // Let a stationary visitor see the full panorama; a touch always restores
 // the interface before activating anything hidden underneath it.
@@ -4180,7 +4928,11 @@ if(requestedQuality==='high'||requestedQuality==='hd')restored=requestedQuality=
 chooseQuality(restored,false);
 
 shadeControls();
-const [first,initial]=hashView();go(first,{first:true,restore:initial});
+const [first,initial]=hashView(),incoming=requestedRoom();
+const entry=incoming&&!location.hash?(previewFor(incoming.z,incoming.number)||118):first;
+go(entry,{first:true,restore:initial}).then(()=>{
+ if(incoming&&scene?.id===entry)showBooking(incoming.z,{number:incoming.number})
+});
 if(document.fonts)document.fonts.ready.then(()=>{for(const t of targets)if(!t.route)t.width=t.b.lastElementChild.offsetWidth||t.width;refresh()});
 })();
 
