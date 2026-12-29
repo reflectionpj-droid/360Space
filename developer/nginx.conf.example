@@ -1,0 +1,22 @@
+# Optional configuration inside an existing TLS server block.
+# Its web root must point to the extracted tour directory.
+# Include the normal mime.types at http level, with avif, webp, woff and mp4.
+index index.html;
+etag on;
+gzip on;
+gzip_vary on;
+gzip_min_length 1024;
+gzip_types application/javascript text/javascript text/css image/svg+xml;
+# Enable HTTP/2 on the TLS virtual host. If ngx_brotli is installed,
+# use Brotli for text and JS. Already-compressed AVIF, WebP and MP4 stay as-is.
+location = /index.html {
+    add_header Cache-Control "no-cache";
+}
+location ~* ^/(p|res|media|thumb|plans)/ {
+    try_files $uri =404;
+    add_header Cache-Control "public, max-age=86400, stale-while-revalidate=3600";
+    # Allow byte ranges for MP4. Do not intercept missing images with index.html.
+}
+location / {
+    try_files $uri $uri/ =404;
+}

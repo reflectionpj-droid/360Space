@@ -1,0 +1,11 @@
+<!-- Пример для отдельной страницы тура. Адрес поддомена указан для будущей настройки. -->
+<!-- На странице Тильды в HEAD -->
+<link rel="preconnect" href="https://tour.res-space.ru">
+
+<!-- Вместо прежнего iframe в блоке T123 -->
+<style>
+#rs-adaptive-tour {display:block;border:0;width:100%;height:100vh;height:100dvh;background:#181714}
+</style>
+<iframe id="rs-adaptive-tour" title="Виртуальный тур по RES SPACE"
+ src="https://tour.res-space.ru/" allow="fullscreen; autoplay; clipboard-write"
+ allowfullscreen loading="eager"></iframe>
